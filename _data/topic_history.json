@@ -713,53 +713,57 @@
     },
     {
       "date": "2026-11-26",
-      "story_count": 9,
+      "story_count": 8,
       "topics": {
         "agent": 1,
-        "benchmark": 2,
         "funding": 4,
-        "Mistral": 1,
-        "Nvidia": 3,
-        "safety": 1
+        "Nvidia": 4,
+        "safety": 2
       }
     },
     {
       "date": "2026-11-27",
-      "story_count": 25,
+      "story_count": 21,
       "topics": {
         "agent": 1,
         "benchmark": 2,
-        "funding": 8,
-        "GPU": 1,
-        "Nvidia": 4,
-        "regulation": 5,
-        "safety": 6
+        "data center": 1,
+        "funding": 6,
+        "Llama": 1,
+        "Nvidia": 2,
+        "regulation": 4,
+        "safety": 5
       }
     },
     {
       "date": "2026-11-28",
-      "story_count": 28,
+      "story_count": 15,
       "topics": {
-        "agent": 1,
-        "Anthropic": 6,
+        "Anthropic": 3,
         "benchmark": 2,
         "Claude": 3,
-        "DeepSeek": 4,
+        "DeepSeek": 3,
         "funding": 2,
         "GPU": 1,
         "Meta": 1,
-        "Nvidia": 1,
         "OpenAI": 2,
         "safety": 2
       }
     },
     {
       "date": "2026-11-29",
-      "story_count": 8,
+      "story_count": 26,
       "topics": {
-        "agent": 1,
-        "ChatGPT": 2,
-        "Claude": 1
+        "agent": 2,
+        "Anthropic": 2,
+        "Claude": 1,
+        "coding": 1,
+        "DeepSeek": 1,
+        "funding": 2,
+        "Llama": 1,
+        "Meta": 1,
+        "Nvidia": 1,
+        "regulation": 1
       }
     }
   ]

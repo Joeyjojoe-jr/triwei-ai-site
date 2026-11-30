@@ -1,11 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-01",
-      "story_count": 1,
-      "topics": {}
-    },
-    {
       "date": "2026-09-02",
       "story_count": 1,
       "topics": {
@@ -713,57 +708,65 @@
     },
     {
       "date": "2026-11-26",
-      "story_count": 8,
+      "story_count": 1,
       "topics": {
-        "agent": 1,
-        "funding": 4,
-        "Nvidia": 4,
-        "safety": 2
+        "safety": 1
       }
     },
     {
       "date": "2026-11-27",
-      "story_count": 21,
+      "story_count": 19,
       "topics": {
         "agent": 1,
-        "benchmark": 2,
-        "data center": 1,
-        "funding": 6,
-        "Llama": 1,
-        "Nvidia": 2,
-        "regulation": 4,
+        "benchmark": 1,
+        "funding": 2,
+        "Nvidia": 1,
+        "regulation": 5,
         "safety": 5
       }
     },
     {
       "date": "2026-11-28",
-      "story_count": 15,
+      "story_count": 9,
       "topics": {
         "Anthropic": 3,
-        "benchmark": 2,
-        "Claude": 3,
-        "DeepSeek": 3,
-        "funding": 2,
-        "GPU": 1,
+        "benchmark": 1,
+        "Claude": 2,
+        "funding": 3,
         "Meta": 1,
-        "OpenAI": 2,
         "safety": 2
       }
     },
     {
       "date": "2026-11-29",
-      "story_count": 26,
+      "story_count": 18,
       "topics": {
-        "agent": 2,
         "Anthropic": 2,
         "Claude": 1,
         "coding": 1,
-        "DeepSeek": 1,
-        "funding": 2,
+        "DeepSeek": 2,
+        "funding": 4,
         "Llama": 1,
         "Meta": 1,
-        "Nvidia": 1,
+        "Nvidia": 4,
         "regulation": 1
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "story_count": 23,
+      "topics": {
+        "agent": 1,
+        "Amazon": 2,
+        "Anthropic": 1,
+        "chip": 1,
+        "Claude": 1,
+        "data center": 1,
+        "DeepSeek": 8,
+        "funding": 5,
+        "Google": 2,
+        "Nvidia": 4,
+        "safety": 1
       }
     }
   ]

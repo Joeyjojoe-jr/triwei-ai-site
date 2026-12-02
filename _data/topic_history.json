@@ -1,13 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-03",
-      "story_count": 1,
-      "topics": {
-        "agent": 1
-      }
-    },
-    {
       "date": "2026-09-04",
       "story_count": 2,
       "topics": {
@@ -770,10 +763,39 @@
     },
     {
       "date": "2026-12-01",
-      "story_count": 10,
+      "story_count": 56,
       "topics": {
-        "Anthropic": 6,
-        "safety": 2
+        "agent": 3,
+        "agentic": 2,
+        "Amazon": 6,
+        "Anthropic": 8,
+        "benchmark": 1,
+        "chip": 3,
+        "Claude": 3,
+        "DeepSeek": 2,
+        "funding": 10,
+        "Google": 2,
+        "Meta": 1,
+        "Nvidia": 9,
+        "OpenAI": 5,
+        "privacy": 1,
+        "regulation": 1,
+        "safety": 10
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "story_count": 14,
+      "topics": {
+        "Anthropic": 1,
+        "Claude": 1,
+        "data center": 2,
+        "funding": 4,
+        "Gemini": 1,
+        "Google": 1,
+        "OpenAI": 3,
+        "regulation": 2,
+        "safety": 3
       }
     }
   ]

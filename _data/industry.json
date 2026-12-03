@@ -1,42 +1,14 @@
 {
-  "generated_utc": "2026-12-02T01:54:39.637263Z",
-  "generated_display": "Dec 02, 2026",
-  "coverage_generated_display": "December 1, 2026 at 7:54 PM CST",
+  "generated_utc": "2026-12-03T06:49:56.445796Z",
+  "generated_display": "Dec 03, 2026",
+  "coverage_generated_display": "December 3, 2026 at 12:49 AM CST",
   "diffusion_watch": {
     "coverage": {
-      "story_count": 1,
-      "lab_count": 2,
-      "labs": [
-        {
-          "name": "DeepSeek",
-          "count": 1
-        },
-        {
-          "name": "Moonshot / Kimi",
-          "count": 1
-        }
-      ],
-      "signals": [
-        {
-          "name": "Open weights",
-          "count": 1
-        }
-      ],
-      "stories": [
-        {
-          "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0b2piWHBySndHX0Fxd0NEZ2lYbUdrQzhxckViNVJYZ2M3UlY1TDU0eFdNM0Y4Qlh0TUtDUVBCcE5jTGZqTTQ2aVQ4THZGN0U?oc=5",
-          "source": "The New Stack",
-          "published_display": "Dec 1, 2026",
-          "labs": [
-            "DeepSeek",
-            "Moonshot / Kimi"
-          ],
-          "signals": [
-            "Open weights"
-          ]
-        }
-      ],
+      "story_count": 0,
+      "lab_count": 0,
+      "labs": [],
+      "signals": [],
+      "stories": [],
       "observed_days": 69,
       "window_days": 365,
       "daily": [
@@ -840,7 +812,7 @@
   "supply_chain": {
     "verified_on": "2026-07-20",
     "verified_display": "Jul 20, 2026",
-    "age_days": 135,
+    "age_days": 136,
     "freshness": "review_due",
     "stages": [
       {
@@ -1196,13 +1168,8 @@
     "series": [
       {
         "term": "funding",
-        "total": 193,
+        "total": 203,
         "points": [
-          {
-            "date": "2026-09-04",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-09-05",
             "count": 0,
@@ -1645,476 +1612,20 @@
           },
           {
             "date": "2026-12-02",
-            "count": 4,
-            "share": 28.6
-          }
-        ]
-      },
-      {
-        "term": "Anthropic",
-        "total": 69,
-        "points": [
-          {
-            "date": "2026-09-04",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-05",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-06",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-07",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-08",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-09",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-10",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-11",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-12",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-13",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-14",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-15",
-            "count": 1,
-            "share": 50.0
-          },
-          {
-            "date": "2026-09-16",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-17",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-18",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-19",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-20",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-21",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-22",
-            "count": 2,
-            "share": 50.0
-          },
-          {
-            "date": "2026-09-23",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-24",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-25",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-26",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-27",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-28",
-            "count": 1,
-            "share": 100.0
-          },
-          {
-            "date": "2026-09-29",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-09-30",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-01",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-02",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-03",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-04",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-05",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-06",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-07",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-08",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-09",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-10",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-11",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-12",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-13",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-14",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-15",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-16",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-17",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-18",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-19",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-20",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-21",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-22",
-            "count": 3,
-            "share": 60.0
-          },
-          {
-            "date": "2026-10-23",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-24",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-25",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-26",
-            "count": 5,
-            "share": 50.0
-          },
-          {
-            "date": "2026-10-27",
-            "count": 1,
-            "share": 50.0
-          },
-          {
-            "date": "2026-10-28",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-29",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-30",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-10-31",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-01",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-02",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-03",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-04",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-05",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-06",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-07",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-08",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-09",
-            "count": 1,
-            "share": 16.7
-          },
-          {
-            "date": "2026-11-10",
-            "count": 9,
-            "share": 42.9
-          },
-          {
-            "date": "2026-11-11",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-12",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-13",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-14",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-15",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-16",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-17",
-            "count": 2,
-            "share": 40.0
-          },
-          {
-            "date": "2026-11-18",
-            "count": 1,
-            "share": 10.0
-          },
-          {
-            "date": "2026-11-19",
-            "count": 1,
-            "share": 25.0
-          },
-          {
-            "date": "2026-11-20",
-            "count": 4,
-            "share": 23.5
-          },
-          {
-            "date": "2026-11-21",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-22",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-23",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-24",
-            "count": 1,
-            "share": 10.0
-          },
-          {
-            "date": "2026-11-25",
-            "count": 1,
-            "share": 12.5
-          },
-          {
-            "date": "2026-11-26",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-27",
-            "count": 0,
-            "share": 0.0
-          },
-          {
-            "date": "2026-11-28",
-            "count": 3,
+            "count": 13,
             "share": 33.3
           },
           {
-            "date": "2026-11-29",
-            "count": 2,
-            "share": 11.1
-          },
-          {
-            "date": "2026-11-30",
-            "count": 22,
-            "share": 36.7
-          },
-          {
-            "date": "2026-12-01",
-            "count": 8,
-            "share": 14.3
-          },
-          {
-            "date": "2026-12-02",
+            "date": "2026-12-03",
             "count": 1,
-            "share": 7.1
+            "share": 3.2
           }
         ]
       },
       {
         "term": "safety",
-        "total": 65,
+        "total": 73,
         "points": [
-          {
-            "date": "2026-09-04",
-            "count": 1,
-            "share": 50.0
-          },
           {
             "date": "2026-09-05",
             "count": 2,
@@ -2557,20 +2068,476 @@
           },
           {
             "date": "2026-12-02",
+            "count": 10,
+            "share": 25.6
+          },
+          {
+            "date": "2026-12-03",
+            "count": 2,
+            "share": 6.5
+          }
+        ]
+      },
+      {
+        "term": "Anthropic",
+        "total": 72,
+        "points": [
+          {
+            "date": "2026-09-05",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-06",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-07",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-08",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-09",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-10",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-11",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-12",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-13",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-14",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-15",
+            "count": 1,
+            "share": 50.0
+          },
+          {
+            "date": "2026-09-16",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-17",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-18",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-19",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-20",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-21",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-22",
+            "count": 2,
+            "share": 50.0
+          },
+          {
+            "date": "2026-09-23",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-24",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-25",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-26",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-27",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-28",
+            "count": 1,
+            "share": 100.0
+          },
+          {
+            "date": "2026-09-29",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-09-30",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-01",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-02",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-03",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-04",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-05",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-06",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-07",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-08",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-09",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-10",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-11",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-12",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-13",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-14",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-15",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-16",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-17",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-18",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-19",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-20",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-21",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-22",
             "count": 3,
-            "share": 21.4
+            "share": 60.0
+          },
+          {
+            "date": "2026-10-23",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-24",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-25",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-26",
+            "count": 5,
+            "share": 50.0
+          },
+          {
+            "date": "2026-10-27",
+            "count": 1,
+            "share": 50.0
+          },
+          {
+            "date": "2026-10-28",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-29",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-30",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-10-31",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-01",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-02",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-03",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-04",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-05",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-06",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-07",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-08",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-09",
+            "count": 1,
+            "share": 16.7
+          },
+          {
+            "date": "2026-11-10",
+            "count": 9,
+            "share": 42.9
+          },
+          {
+            "date": "2026-11-11",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-12",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-13",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-14",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-15",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-16",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-17",
+            "count": 2,
+            "share": 40.0
+          },
+          {
+            "date": "2026-11-18",
+            "count": 1,
+            "share": 10.0
+          },
+          {
+            "date": "2026-11-19",
+            "count": 1,
+            "share": 25.0
+          },
+          {
+            "date": "2026-11-20",
+            "count": 4,
+            "share": 23.5
+          },
+          {
+            "date": "2026-11-21",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-22",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-23",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-24",
+            "count": 1,
+            "share": 10.0
+          },
+          {
+            "date": "2026-11-25",
+            "count": 1,
+            "share": 12.5
+          },
+          {
+            "date": "2026-11-26",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-27",
+            "count": 0,
+            "share": 0.0
+          },
+          {
+            "date": "2026-11-28",
+            "count": 3,
+            "share": 33.3
+          },
+          {
+            "date": "2026-11-29",
+            "count": 2,
+            "share": 11.1
+          },
+          {
+            "date": "2026-11-30",
+            "count": 22,
+            "share": 36.7
+          },
+          {
+            "date": "2026-12-01",
+            "count": 8,
+            "share": 14.3
+          },
+          {
+            "date": "2026-12-02",
+            "count": 3,
+            "share": 7.7
+          },
+          {
+            "date": "2026-12-03",
+            "count": 1,
+            "share": 3.2
           }
         ]
       },
       {
         "term": "Nvidia",
-        "total": 59,
+        "total": 67,
         "points": [
-          {
-            "date": "2026-09-04",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-09-05",
             "count": 0,
@@ -3013,20 +2980,20 @@
           },
           {
             "date": "2026-12-02",
-            "count": 0,
-            "share": 0.0
+            "count": 6,
+            "share": 15.4
+          },
+          {
+            "date": "2026-12-03",
+            "count": 2,
+            "share": 6.5
           }
         ]
       },
       {
         "term": "OpenAI",
-        "total": 28,
+        "total": 32,
         "points": [
-          {
-            "date": "2026-09-04",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-09-05",
             "count": 0,
@@ -3469,20 +3436,20 @@
           },
           {
             "date": "2026-12-02",
+            "count": 4,
+            "share": 10.3
+          },
+          {
+            "date": "2026-12-03",
             "count": 3,
-            "share": 21.4
+            "share": 9.7
           }
         ]
       },
       {
-        "term": "regulation",
-        "total": 27,
+        "term": "Google",
+        "total": 29,
         "points": [
-          {
-            "date": "2026-09-04",
-            "count": 1,
-            "share": 50.0
-          },
           {
             "date": "2026-09-05",
             "count": 0,
@@ -3525,8 +3492,8 @@
           },
           {
             "date": "2026-09-13",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 50.0
           },
           {
             "date": "2026-09-14",
@@ -3545,13 +3512,13 @@
           },
           {
             "date": "2026-09-17",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 33.3
           },
           {
             "date": "2026-09-18",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 100.0
           },
           {
             "date": "2026-09-19",
@@ -3570,8 +3537,8 @@
           },
           {
             "date": "2026-09-22",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 25.0
           },
           {
             "date": "2026-09-23",
@@ -3580,13 +3547,13 @@
           },
           {
             "date": "2026-09-24",
-            "count": 0,
-            "share": 0.0
+            "count": 2,
+            "share": 100.0
           },
           {
             "date": "2026-09-25",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 100.0
           },
           {
             "date": "2026-09-26",
@@ -3610,23 +3577,23 @@
           },
           {
             "date": "2026-09-30",
-            "count": 0,
-            "share": 0.0
+            "count": 2,
+            "share": 25.0
           },
           {
             "date": "2026-10-01",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 100.0
           },
           {
             "date": "2026-10-02",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 14.3
           },
           {
             "date": "2026-10-03",
-            "count": 0,
-            "share": 0.0
+            "count": 2,
+            "share": 50.0
           },
           {
             "date": "2026-10-04",
@@ -3635,13 +3602,13 @@
           },
           {
             "date": "2026-10-05",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 16.7
           },
           {
             "date": "2026-10-06",
-            "count": 1,
-            "share": 100.0
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-10-07",
@@ -3655,8 +3622,8 @@
           },
           {
             "date": "2026-10-09",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 25.0
           },
           {
             "date": "2026-10-10",
@@ -3725,18 +3692,18 @@
           },
           {
             "date": "2026-10-23",
-            "count": 1,
-            "share": 14.3
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-10-24",
-            "count": 1,
-            "share": 50.0
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-10-25",
-            "count": 1,
-            "share": 100.0
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-10-26",
@@ -3750,8 +3717,8 @@
           },
           {
             "date": "2026-10-28",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 100.0
           },
           {
             "date": "2026-10-29",
@@ -3770,8 +3737,8 @@
           },
           {
             "date": "2026-11-01",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 100.0
           },
           {
             "date": "2026-11-02",
@@ -3810,8 +3777,8 @@
           },
           {
             "date": "2026-11-09",
-            "count": 0,
-            "share": 0.0
+            "count": 3,
+            "share": 50.0
           },
           {
             "date": "2026-11-10",
@@ -3835,13 +3802,13 @@
           },
           {
             "date": "2026-11-14",
-            "count": 2,
-            "share": 40.0
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-11-15",
-            "count": 1,
-            "share": 100.0
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-11-16",
@@ -3850,8 +3817,8 @@
           },
           {
             "date": "2026-11-17",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 20.0
           },
           {
             "date": "2026-11-18",
@@ -3860,13 +3827,13 @@
           },
           {
             "date": "2026-11-19",
-            "count": 0,
-            "share": 0.0
+            "count": 1,
+            "share": 25.0
           },
           {
             "date": "2026-11-20",
-            "count": 1,
-            "share": 5.9
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-11-21",
@@ -3885,13 +3852,13 @@
           },
           {
             "date": "2026-11-24",
-            "count": 2,
-            "share": 20.0
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-11-25",
-            "count": 3,
-            "share": 37.5
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-11-26",
@@ -3900,8 +3867,8 @@
           },
           {
             "date": "2026-11-27",
-            "count": 5,
-            "share": 26.3
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-11-28",
@@ -3910,23 +3877,28 @@
           },
           {
             "date": "2026-11-29",
-            "count": 1,
-            "share": 5.6
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-11-30",
-            "count": 3,
-            "share": 5.0
+            "count": 1,
+            "share": 1.7
           },
           {
             "date": "2026-12-01",
-            "count": 1,
-            "share": 1.8
+            "count": 2,
+            "share": 3.6
           },
           {
             "date": "2026-12-02",
-            "count": 2,
-            "share": 14.3
+            "count": 3,
+            "share": 7.7
+          },
+          {
+            "date": "2026-12-03",
+            "count": 0,
+            "share": 0.0
           }
         ]
       }
@@ -3959,8 +3931,70 @@
     ],
     "companies": [
       {
+        "name": "Nvidia",
+        "story_count": 8,
+        "cells": [
+          {
+            "key": "hardware",
+            "label": "Chips & hardware",
+            "count": 7
+          },
+          {
+            "key": "cloud",
+            "label": "Cloud & compute",
+            "count": 1
+          },
+          {
+            "key": "models",
+            "label": "Models & research",
+            "count": 1
+          },
+          {
+            "key": "apps",
+            "label": "Tools & applications",
+            "count": 1
+          },
+          {
+            "key": "society",
+            "label": "Policy & society",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "story_count": 7,
+        "cells": [
+          {
+            "key": "hardware",
+            "label": "Chips & hardware",
+            "count": 1
+          },
+          {
+            "key": "cloud",
+            "label": "Cloud & compute",
+            "count": 0
+          },
+          {
+            "key": "models",
+            "label": "Models & research",
+            "count": 1
+          },
+          {
+            "key": "apps",
+            "label": "Tools & applications",
+            "count": 2
+          },
+          {
+            "key": "society",
+            "label": "Policy & society",
+            "count": 0
+          }
+        ]
+      },
+      {
         "name": "Anthropic",
-        "story_count": 12,
+        "story_count": 4,
         "cells": [
           {
             "key": "hardware",
@@ -3970,38 +4004,7 @@
           {
             "key": "cloud",
             "label": "Cloud & compute",
-            "count": 2
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
-            "count": 5
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 4
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 7
-          }
-        ]
-      },
-      {
-        "name": "Nvidia",
-        "story_count": 9,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 6
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
-            "count": 1
+            "count": 0
           },
           {
             "key": "models",
@@ -4011,38 +4014,7 @@
           {
             "key": "apps",
             "label": "Tools & applications",
-            "count": 1
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 3
-          }
-        ]
-      },
-      {
-        "name": "OpenAI",
-        "story_count": 8,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 2
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
-            "count": 3
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
-            "count": 3
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 1
+            "count": 0
           },
           {
             "key": "society",
@@ -4058,38 +4030,7 @@
           {
             "key": "hardware",
             "label": "Chips & hardware",
-            "count": 1
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
-            "count": 0
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
             "count": 2
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 1
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "name": "DeepSeek",
-        "story_count": 2,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 0
           },
           {
             "key": "cloud",
@@ -4099,7 +4040,7 @@
           {
             "key": "models",
             "label": "Models & research",
-            "count": 2
+            "count": 1
           },
           {
             "key": "apps",
@@ -4115,7 +4056,38 @@
       },
       {
         "name": "Meta",
-        "story_count": 1,
+        "story_count": 3,
+        "cells": [
+          {
+            "key": "hardware",
+            "label": "Chips & hardware",
+            "count": 3
+          },
+          {
+            "key": "cloud",
+            "label": "Cloud & compute",
+            "count": 2
+          },
+          {
+            "key": "models",
+            "label": "Models & research",
+            "count": 0
+          },
+          {
+            "key": "apps",
+            "label": "Tools & applications",
+            "count": 0
+          },
+          {
+            "key": "society",
+            "label": "Policy & society",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "name": "Microsoft",
+        "story_count": 2,
         "cells": [
           {
             "key": "hardware",
@@ -4130,12 +4102,43 @@
           {
             "key": "models",
             "label": "Models & research",
-            "count": 0
+            "count": 1
           },
           {
             "key": "apps",
             "label": "Tools & applications",
+            "count": 0
+          },
+          {
+            "key": "society",
+            "label": "Policy & society",
             "count": 1
+          }
+        ]
+      },
+      {
+        "name": "DeepSeek",
+        "story_count": 1,
+        "cells": [
+          {
+            "key": "hardware",
+            "label": "Chips & hardware",
+            "count": 1
+          },
+          {
+            "key": "cloud",
+            "label": "Cloud & compute",
+            "count": 1
+          },
+          {
+            "key": "models",
+            "label": "Models & research",
+            "count": 1
+          },
+          {
+            "key": "apps",
+            "label": "Tools & applications",
+            "count": 0
           },
           {
             "key": "society",
@@ -4145,7 +4148,7 @@
         ]
       },
       {
-        "name": "Moonshot",
+        "name": "xAI",
         "story_count": 1,
         "cells": [
           {
@@ -4156,7 +4159,7 @@
           {
             "key": "cloud",
             "label": "Cloud & compute",
-            "count": 1
+            "count": 0
           },
           {
             "key": "models",
@@ -4184,7 +4187,7 @@
     "status": "available",
     "verified_on": "2026-07-20",
     "verified_display": "Jul 20, 2026",
-    "age_days": 135,
+    "age_days": 136,
     "max_current_age_days": 30,
     "freshness": "expired",
     "models": [

@@ -1,13 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-05",
-      "story_count": 2,
-      "topics": {
-        "safety": 2
-      }
-    },
-    {
       "date": "2026-09-06",
       "story_count": 1,
       "topics": {
@@ -800,16 +793,35 @@
     },
     {
       "date": "2026-12-03",
-      "story_count": 31,
+      "story_count": 40,
       "topics": {
-        "agent": 1,
-        "Anthropic": 1,
+        "Anthropic": 3,
+        "ChatGPT": 1,
         "chip": 1,
-        "funding": 1,
-        "Nvidia": 2,
-        "OpenAI": 3,
+        "Claude": 1,
+        "DeepSeek": 1,
+        "funding": 9,
+        "Llama": 2,
+        "Mistral": 2,
+        "Nvidia": 6,
         "regulation": 3,
-        "safety": 2
+        "safety": 10
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "story_count": 30,
+      "topics": {
+        "Amazon": 2,
+        "benchmark": 3,
+        "Claude": 1,
+        "DeepSeek": 4,
+        "funding": 5,
+        "Gemini": 1,
+        "Llama": 1,
+        "Nvidia": 5,
+        "OpenAI": 4,
+        "safety": 4
       }
     }
   ]

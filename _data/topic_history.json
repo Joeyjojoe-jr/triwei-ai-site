@@ -793,35 +793,37 @@
     },
     {
       "date": "2026-12-03",
-      "story_count": 40,
+      "story_count": 6,
       "topics": {
-        "Anthropic": 3,
-        "ChatGPT": 1,
-        "chip": 1,
-        "Claude": 1,
-        "DeepSeek": 1,
-        "funding": 9,
-        "Llama": 2,
-        "Mistral": 2,
-        "Nvidia": 6,
-        "regulation": 3,
-        "safety": 10
+        "Anthropic": 1,
+        "data center": 1,
+        "Nvidia": 1,
+        "regulation": 1,
+        "safety": 5
       }
     },
     {
       "date": "2026-12-04",
-      "story_count": 30,
+      "story_count": 64,
       "topics": {
-        "Amazon": 2,
-        "benchmark": 3,
+        "agent": 4,
+        "Amazon": 1,
+        "Anthropic": 5,
+        "benchmark": 1,
+        "chip": 4,
         "Claude": 1,
-        "DeepSeek": 4,
-        "funding": 5,
-        "Gemini": 1,
-        "Llama": 1,
-        "Nvidia": 5,
-        "OpenAI": 4,
-        "safety": 4
+        "data center": 1,
+        "DeepSeek": 3,
+        "funding": 14,
+        "Google": 1,
+        "Meta": 1,
+        "Microsoft": 1,
+        "Mistral": 2,
+        "Nvidia": 13,
+        "OpenAI": 8,
+        "regulation": 2,
+        "safety": 7,
+        "video": 2
       }
     }
   ]

@@ -1,14 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-10",
-      "story_count": 1,
-      "topics": {
-        "funding": 1,
-        "OpenAI": 1
-      }
-    },
-    {
       "date": "2026-09-11",
       "story_count": 4,
       "topics": {
@@ -812,24 +804,34 @@
     },
     {
       "date": "2026-12-08",
-      "story_count": 64,
+      "story_count": 58,
       "topics": {
         "agent": 1,
-        "alignment": 1,
-        "Anthropic": 1,
-        "benchmark": 2,
-        "ChatGPT": 1,
-        "Claude": 1,
-        "DeepSeek": 3,
-        "funding": 10,
-        "Gemini": 2,
-        "Google": 1,
-        "Microsoft": 10,
-        "multimodal": 1,
-        "Nvidia": 5,
-        "OpenAI": 5,
+        "Anthropic": 8,
+        "benchmark": 1,
+        "chip": 1,
+        "Claude": 9,
+        "funding": 13,
+        "Microsoft": 7,
+        "Nvidia": 8,
+        "OpenAI": 2,
+        "regulation": 2,
+        "safety": 10
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "story_count": 12,
+      "topics": {
+        "agent": 1,
+        "benchmark": 1,
+        "Claude": 2,
+        "funding": 2,
+        "Gemini": 1,
+        "Microsoft": 2,
+        "Nvidia": 2,
         "regulation": 1,
-        "safety": 13
+        "safety": 2
       }
     }
   ]

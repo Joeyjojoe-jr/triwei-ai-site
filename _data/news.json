@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-12T05:39:54.621822Z",
-  "generated_display": "December 11, 2026 at 11:39 PM CST",
-  "item_count": 256,
+  "generated_utc": "2026-12-12T21:55:05.571904Z",
+  "generated_display": "December 12, 2026 at 3:55 PM CST",
+  "item_count": 264,
   "category_order": [
     "labs",
     "research",
@@ -14,16 +14,131 @@
       "label": "Labs & Industry",
       "items": [
         {
-          "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-          "source": "WSJ",
+          "title": "50 Providers Sell One DeepSeek Model at a 17x Price Spread",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekJmSmY2SlNfR2V5akJ1ZktMMVgzX0Z5X19pWW9aa1BORU16aTV1cnhZS3RWVF95VjlhYUNLZzB3V3A1Nm1SbWlWQ09FLWE3anJ5STE5RnZsOXFsVDU0UjMyQ1lrSElXZk0wS0FvRjNPU3lRckkxZ0FMTC1IOW9adDlVMHF2MHNqX05FVjZ4WQ?oc=5",
+          "source": "FourWeekMBA",
           "category": "labs",
           "category_label": "Labs & Industry",
           "published_display": "Dec 12, 2026",
-          "published_iso": "2026-12-12T05:00:56Z",
-          "summary": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models WSJ",
+          "published_iso": "2026-12-12T21:39:21Z",
+          "summary": "50 Providers Sell One DeepSeek Model at a 17x Price Spread FourWeekMBA",
           "ethics_tags": [],
-          "trend_score": 83
+          "trend_score": 17
+        },
+        {
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "source": "The Verge",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T19:13:34Z",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable…",
+          "ethics_tags": [],
+          "trend_score": 15
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source": "TechCrunch",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T18:00:00Z",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "ethics_tags": [
+            "Safety & Alignment",
+            "Regulation & Governance"
+          ],
+          "trend_score": 138
+        },
+        {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+          "source": "TechCrunch",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T17:27:55Z",
+          "summary": "OpenAI reportedly sees major revenue slowdown TechCrunch",
+          "ethics_tags": [],
+          "trend_score": 32
+        },
+        {
+          "title": "OpenAI’s new water and power numbers are missing the big picture",
+          "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "source": "The Verge",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T17:24:57Z",
+          "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single…",
+          "ethics_tags": [
+            "Energy & Environment"
+          ],
+          "trend_score": 37
+        },
+        {
+          "title": "Anthropic co-founder gifts shares to U.S. children",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53OVBjS1ZzQ194S09Ja3JTX29OMllCMlBWcXU0bHV1aTBTcHFjTFNJWmJUOHlReTdYT2plUXhSUklBQlZPZmR3a3dNaHNRUUY4WG5ZLW9mWVllZE1Eb0lzQlhMOVVaLTBfNWJ4TTlGc0N5UQ?oc=5",
+          "source": "Axios",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T13:27:03Z",
+          "summary": "Anthropic co-founder gifts shares to U.S. children Axios",
+          "ethics_tags": [],
+          "trend_score": 46
+        },
+        {
+          "title": "MiniMax keeps M4 public, opens limited tests of a stronger AI model",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCN3lTb0cxNFZjWDMxSHFJV0g4Rk1RZEQtaEUwWFVqbVlJZE9EN3lLc1d3cXNFcWhWQ2piOThId2NnQ19QTHRBX1pwaG1lMDhJZ3Y1MTFhNVFKbm9IMnNMeGlKUjhBQXZvWktkMkhxMDEwU09DczhKb29mV3Z3X2s?oc=5",
+          "source": "Crypto Briefing",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T11:36:49Z",
+          "summary": "MiniMax keeps M4 public, opens limited tests of a stronger AI model Crypto Briefing",
+          "ethics_tags": [],
+          "trend_score": 0
+        },
+        {
+          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+          "source": "Reuters",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T08:59:46Z",
+          "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters",
+          "ethics_tags": [],
+          "trend_score": 84
+        },
+        {
+          "title": "Helpful, Honest, and Harmless Robots",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+          "source": "Anthropic Alignment Science Blog",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T05:43:47Z",
+          "summary": "Helpful, Honest, and Harmless Robots Anthropic Alignment Science Blog",
+          "ethics_tags": [
+            "Safety & Alignment"
+          ],
+          "trend_score": 46
+        },
+        {
+          "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
+          "source": "Reuters",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T04:04:24Z",
+          "summary": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 Reuters",
+          "ethics_tags": [],
+          "trend_score": 46
         },
         {
           "title": "OpenAI sets up first mainland China subsidiary",
@@ -35,7 +150,7 @@
           "published_iso": "2026-12-12T03:13:23Z",
           "summary": "OpenAI sets up first mainland China subsidiary Reuters",
           "ethics_tags": [],
-          "trend_score": 36
+          "trend_score": 32
         },
         {
           "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
@@ -44,10 +159,22 @@
           "category": "labs",
           "category_label": "Labs & Industry",
           "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T23:30:00Z",
+          "published_iso": "2026-12-11T23:32:30Z",
           "summary": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches WSJ",
           "ethics_tags": [],
-          "trend_score": 36
+          "trend_score": 32
+        },
+        {
+          "title": "GPT-6.3 Astra System Card",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5",
+          "source": "OpenAI",
+          "category": "labs",
+          "category_label": "Labs & Industry",
+          "published_display": "Dec 11, 2026",
+          "published_iso": "2026-12-11T22:34:45Z",
+          "summary": "GPT-6.3 Astra System Card OpenAI",
+          "ethics_tags": [],
+          "trend_score": 38
         },
         {
           "title": "Amodei Won't Pause AI, DeepSeek Is 30x Cheaper, and Claude Found a Dwarf Planet in Five Hours",
@@ -60,18 +187,23 @@
           "summary": "Amodei Won't Pause AI, DeepSeek Is 30x Cheaper, and Claude Found a Dwarf Planet in Five Hours BigGo Finance",
           "ethics_tags": [],
           "trend_score": 33
-        },
+        }
+      ],
+      "folder_items": [
         {
-          "title": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5",
-          "source": "Business Insider",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "source": "TechCrunch",
           "category": "labs",
           "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T22:01:00Z",
-          "summary": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut Business Insider",
-          "ethics_tags": [],
-          "trend_score": 83
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T18:00:00Z",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "ethics_tags": [
+            "Safety & Alignment",
+            "Regulation & Governance"
+          ],
+          "trend_score": 138
         },
         {
           "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
@@ -79,35 +211,11 @@
           "source": "Reuters",
           "category": "labs",
           "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T21:45:07Z",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T08:59:46Z",
           "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters",
           "ethics_tags": [],
-          "trend_score": 88
-        },
-        {
-          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-          "source": "The Verge",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T21:05:42Z",
-          "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and…",
-          "ethics_tags": [],
-          "trend_score": 41
-        },
-        {
-          "title": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: No Such Model Yet",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84TE9pUkcyT0VoNi1DSjJCRnZCMTFoZDBVbFdaNGFQZGRXeG1yNF8tbGowUEl6ZFZYWGo3QXJWODFkdFEzaVJ0ZFhxMHFEVkRIUE8zT0paelBnRzVzcFhZWTFhbmF1Uy1pUjVR?oc=5",
-          "source": "OrcaRouter",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T20:45:40Z",
-          "summary": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: No Such Model Yet OrcaRouter",
-          "ethics_tags": [],
-          "trend_score": 22
+          "trend_score": 84
         },
         {
           "title": "Anthropic co-founder gifts shares to U.S. children",
@@ -115,158 +223,61 @@
           "source": "Axios",
           "category": "labs",
           "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T19:47:08Z",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T13:27:03Z",
           "summary": "Anthropic co-founder gifts shares to U.S. children Axios",
           "ethics_tags": [],
-          "trend_score": 47
-        },
-        {
-          "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
-          "source": "CNBC",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T19:00:01Z",
-          "summary": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model CNBC",
-          "ethics_tags": [],
-          "trend_score": 41
-        },
-        {
-          "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
-          "source": "The Decoder",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T17:47:29Z",
-          "summary": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code The Decoder",
-          "ethics_tags": [],
-          "trend_score": 0
-        },
-        {
-          "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5",
-          "source": "Scientific American",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T17:30:00Z",
-          "summary": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term Scientific American",
-          "ethics_tags": [],
-          "trend_score": 83
-        },
-        {
-          "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-          "source": "Reuters",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T17:20:49Z",
-          "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders Reuters",
-          "ethics_tags": [
-            "Safety & Alignment"
-          ],
-          "trend_score": 47
-        },
-        {
-          "title": "MiniMax restricts its M4 AI model after unexpected strength in cryptography research",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYaG9ZamVaU1RpWDJJMHlEZnpIdW9wdGpNT19seUh3Sl8tc0tOUXY0cUxwNW1oRXAwdU1NNmxVRmtGRW9hbWVNR0tDdEkwOTYtcG1KTEdXQXFMNGp3VnpSOTRob29XUzlFUmpMSVlFVnZuUQ?oc=5",
-          "source": "Crypto Briefing",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T14:06:23Z",
-          "summary": "MiniMax restricts its M4 AI model after unexpected strength in cryptography research Crypto Briefing",
-          "ethics_tags": [],
-          "trend_score": 0
-        }
-      ],
-      "folder_items": [
-        {
-          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-          "source": "Reuters",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T21:45:07Z",
-          "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters",
-          "ethics_tags": [],
-          "trend_score": 88
-        },
-        {
-          "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-          "source": "WSJ",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 12, 2026",
-          "published_iso": "2026-12-12T05:00:56Z",
-          "summary": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models WSJ",
-          "ethics_tags": [],
-          "trend_score": 83
-        },
-        {
-          "title": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5",
-          "source": "Business Insider",
-          "category": "labs",
-          "category_label": "Labs & Industry",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T22:01:00Z",
-          "summary": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut Business Insider",
-          "ethics_tags": [],
-          "trend_score": 83
+          "trend_score": 46
         }
       ],
       "subcategories": [
+        {
+          "key": "hardware",
+          "label": "Chips, Robots & Devices",
+          "count": 1,
+          "folder_items": [
+            {
+              "title": "Helpful, Honest, and Harmless Robots",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+              "source": "Anthropic Alignment Science Blog",
+              "category": "labs",
+              "category_label": "Labs & Industry",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T05:43:47Z",
+              "summary": "Helpful, Honest, and Harmless Robots Anthropic Alignment Science Blog",
+              "ethics_tags": [
+                "Safety & Alignment"
+              ],
+              "trend_score": 46
+            }
+          ]
+        },
         {
           "key": "governance",
           "label": "Lab Safety & Policy",
           "count": 1,
           "folder_items": [
             {
-              "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
-              "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-              "source": "Reuters",
+              "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+              "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+              "source": "TechCrunch",
               "category": "labs",
               "category_label": "Labs & Industry",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T17:20:49Z",
-              "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders Reuters",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T18:00:00Z",
+              "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
               "ethics_tags": [
-                "Safety & Alignment"
+                "Safety & Alignment",
+                "Regulation & Governance"
               ],
-              "trend_score": 47
-            }
-          ]
-        },
-        {
-          "key": "enterprise",
-          "label": "Enterprise AI",
-          "count": 1,
-          "folder_items": [
-            {
-              "title": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut",
-              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5",
-              "source": "Business Insider",
-              "category": "labs",
-              "category_label": "Labs & Industry",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T22:01:00Z",
-              "summary": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut Business Insider",
-              "ethics_tags": [],
-              "trend_score": 83
+              "trend_score": 138
             }
           ]
         },
         {
           "key": "models",
           "label": "Models & Releases",
-          "count": 9,
+          "count": 6,
           "folder_items": [
             {
               "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
@@ -274,78 +285,80 @@
               "source": "Reuters",
               "category": "labs",
               "category_label": "Labs & Industry",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T21:45:07Z",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T08:59:46Z",
               "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters",
               "ethics_tags": [],
-              "trend_score": 88
+              "trend_score": 84
             },
             {
-              "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-              "source": "WSJ",
-              "category": "labs",
-              "category_label": "Labs & Industry",
-              "published_display": "Dec 12, 2026",
-              "published_iso": "2026-12-12T05:00:56Z",
-              "summary": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models WSJ",
-              "ethics_tags": [],
-              "trend_score": 83
-            },
-            {
-              "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-              "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-              "source": "The Verge",
+              "title": "GPT-6.3 Astra System Card",
+              "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5",
+              "source": "OpenAI",
               "category": "labs",
               "category_label": "Labs & Industry",
               "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T21:05:42Z",
-              "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and…",
+              "published_iso": "2026-12-11T22:34:45Z",
+              "summary": "GPT-6.3 Astra System Card OpenAI",
               "ethics_tags": [],
-              "trend_score": 41
+              "trend_score": 38
+            },
+            {
+              "title": "Amodei Won't Pause AI, DeepSeek Is 30x Cheaper, and Claude Found a Dwarf Planet in Five Hours",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Jc2dvc3R4Rk1TVGhra3BlNEozUjZMR0hZQm1ZT05PZ21GSWd0eV9YbHdSeE90WW9IUFhVSmswbG1wMXhBVUlBZFA0MTVVdDdNeUhvNF9XUXloRlU?oc=5",
+              "source": "BigGo Finance",
+              "category": "labs",
+              "category_label": "Labs & Industry",
+              "published_display": "Dec 11, 2026",
+              "published_iso": "2026-12-11T22:08:00Z",
+              "summary": "Amodei Won't Pause AI, DeepSeek Is 30x Cheaper, and Claude Found a Dwarf Planet in Five Hours BigGo Finance",
+              "ethics_tags": [],
+              "trend_score": 33
             }
           ]
         },
         {
           "key": "frontier",
           "label": "Frontier Labs",
-          "count": 3,
+          "count": 6,
           "folder_items": [
-            {
-              "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
-              "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5",
-              "source": "Scientific American",
-              "category": "labs",
-              "category_label": "Labs & Industry",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T17:30:00Z",
-              "summary": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term Scientific American",
-              "ethics_tags": [],
-              "trend_score": 83
-            },
             {
               "title": "Anthropic co-founder gifts shares to U.S. children",
               "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53OVBjS1ZzQ194S09Ja3JTX29OMllCMlBWcXU0bHV1aTBTcHFjTFNJWmJUOHlReTdYT2plUXhSUklBQlZPZmR3a3dNaHNRUUY4WG5ZLW9mWVllZE1Eb0lzQlhMOVVaLTBfNWJ4TTlGc0N5UQ?oc=5",
               "source": "Axios",
               "category": "labs",
               "category_label": "Labs & Industry",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T19:47:08Z",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T13:27:03Z",
               "summary": "Anthropic co-founder gifts shares to U.S. children Axios",
               "ethics_tags": [],
-              "trend_score": 47
+              "trend_score": 46
             },
             {
-              "title": "OpenAI sets up first mainland China subsidiary",
-              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+              "title": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
               "source": "Reuters",
               "category": "labs",
               "category_label": "Labs & Industry",
               "published_display": "Dec 12, 2026",
-              "published_iso": "2026-12-12T03:13:23Z",
-              "summary": "OpenAI sets up first mainland China subsidiary Reuters",
+              "published_iso": "2026-12-12T04:04:24Z",
+              "summary": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 Reuters",
               "ethics_tags": [],
-              "trend_score": 36
+              "trend_score": 46
+            },
+            {
+              "title": "OpenAI’s new water and power numbers are missing the big picture",
+              "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+              "source": "The Verge",
+              "category": "labs",
+              "category_label": "Labs & Industry",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T17:24:57Z",
+              "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single…",
+              "ethics_tags": [
+                "Energy & Environment"
+              ],
+              "trend_score": 37
             }
           ]
         }
@@ -354,6 +367,30 @@
     "research": {
       "label": "Research & Papers",
       "items": [
+        {
+          "title": "Study Finds Similar Collapse Patterns Across Three Language Model Families",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUEzbGptVEloMHdrSklZMHN2NEdyandERmdvWDJVVm9VWm0xN2RCMTlYSEc5Y1FuV2I0UkNoTXN0TWZZZVBuaExmS3MxdjZOdXhDbnhYT1AtTjdMNGZNWjdzN3VQY00zX0NJWk83aURlUEgtMG9xYmNENWtYUzY0dzZTQXV2Y3FaM1JwN0gydXhNN21OTkNwY3F1VmloVGVk?oc=5",
+          "source": "Bioengineer.org",
+          "category": "research",
+          "category_label": "Research & Papers",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T19:18:42Z",
+          "summary": "Study Finds Similar Collapse Patterns Across Three Language Model Families Bioengineer.org",
+          "ethics_tags": [],
+          "trend_score": 0
+        },
+        {
+          "title": "Anthropic warns that AI research automation risks are becoming harder to assess",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
+          "source": "Security Affairs",
+          "category": "research",
+          "category_label": "Research & Papers",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T18:37:13Z",
+          "summary": "Anthropic warns that AI research automation risks are becoming harder to assess Security Affairs",
+          "ethics_tags": [],
+          "trend_score": 46
+        },
         {
           "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
           "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZXhvTG51amJFS3RYNGdlOFByOEN1MGJnOTBKVjdmSno4N0tjS2ltemxGdUZCRFZTcHFqa1JPU28za05DOU5yTTNIRUIyTEJWbElpMHlJT3VyUHpneUlFMUNiVVZxUzFuTmhyaDc4a253MDVpTWozQ1EtcnpVcGhvc3ZQTUx4MlJQTlVfNjdseXhibXRPRGJpb1YydUdFVUZYNEd4bTExaFVsSHhoSkFMQXUzOXpZT0hXRzdCR3dlYnNvUzZJSjAyZGtoa21ha0Z1QkdYdHltTEhoYnM0VXozc0U0Q0VubG53eE1qNlMxcUNCS0xxTjN0QlpuS0ZzbDVRTWRPaFU0XzFaSWloVjk4Vw?oc=5",
@@ -379,18 +416,6 @@
           "trend_score": 0
         },
         {
-          "title": "OpenAI misses revenue targets as new AI model disappoints - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFZaVlVLdUpSQzAxb01YSVlhekE3aEJudmVxVlIzVjRXMGVyRDhSZFBESW5Ia1p6NVNUZVFqeDE3Y1RNMXQ0Zm1vcVcwbzJFckpWQWdZMWphSnBxR3Y3ekhhN0NWS053eThTVW9Ta1E5ZFdJc3E3YXo5TmZPNl9yWGdQZ0xaU24zX19mUU9VTHZwRlU3Z2FFeEJ5VWRkcEVqVDRfeEZMUkRxY05GOFJlSGNVT0w?oc=5",
-          "source": "Investing.com",
-          "category": "research",
-          "category_label": "Research & Papers",
-          "published_display": "Dec 12, 2026",
-          "published_iso": "2026-12-12T00:05:29Z",
-          "summary": "OpenAI misses revenue targets as new AI model disappoints - WSJ Investing.com",
-          "ethics_tags": [],
-          "trend_score": 36
-        },
-        {
           "title": "OpenAI has unveiled a new AI model, Astra, designed for professional tasks",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT0JTem44d1MzY2xVZjFZczhvQ1RxWFZfUmxlVFMxdWkzNFVCZzVVaWlHNFhHQTBoLVIzSExrbmhjWEwyaFZKRTNZUmY3bE0tU1hWZzVlbkwyY2QtdXZMNWNIa2d3cC0xR282dzFZQ0JreUFZT0lYTl9LUmE0eVlZcXVvdFlrQ0RyR3hQYnNTaS02QTBSdWoyclRKT0taTmlLcUZMMFhDNA?oc=5",
           "source": "Oninvest",
@@ -400,7 +425,7 @@
           "published_iso": "2026-12-11T21:19:08Z",
           "summary": "OpenAI has unveiled a new AI model, Astra, designed for professional tasks Oninvest",
           "ethics_tags": [],
-          "trend_score": 36
+          "trend_score": 32
         },
         {
           "title": "Muck Rack Wins Four AMEC Awards for Communications Measurement and AI Research",
@@ -436,7 +461,7 @@
           "published_iso": "2026-12-11T12:29:30Z",
           "summary": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold The Decoder",
           "ethics_tags": [],
-          "trend_score": 47
+          "trend_score": 46
         },
         {
           "title": "Anthropic raises AI research risk to 'uncertain,' delays next model training",
@@ -448,7 +473,7 @@
           "published_iso": "2026-12-11T12:21:19Z",
           "summary": "Anthropic raises AI research risk to 'uncertain,' delays next model training Quartz",
           "ethics_tags": [],
-          "trend_score": 47
+          "trend_score": 46
         },
         {
           "title": "Anthropic Raises Its AI Research Risk Rating From Low to Uncertain",
@@ -460,7 +485,7 @@
           "published_iso": "2026-12-11T09:57:00Z",
           "summary": "Anthropic Raises Its AI Research Risk Rating From Low to Uncertain Technology Org",
           "ethics_tags": [],
-          "trend_score": 47
+          "trend_score": 46
         },
         {
           "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
@@ -472,7 +497,7 @@
           "published_iso": "2026-12-11T08:11:14Z",
           "summary": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? alphaXiv",
           "ethics_tags": [],
-          "trend_score": 12
+          "trend_score": 15
         },
         {
           "title": "Meet Molmo3-8B: An Open Vision-Language Model for Spatial and 3D Understanding",
@@ -508,22 +533,22 @@
           "published_iso": "2026-12-11T03:23:56Z",
           "summary": "Anthropic raises AI risk assessment, says security concerns cloud automated AI research Anadolu Ajansı",
           "ethics_tags": [],
-          "trend_score": 47
-        },
-        {
-          "title": "Faculty-led AI research initiative announces new leadership structure to support interdisciplinary research",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMTRTLTBzYXV2OFlCb2F0bER6VEZyMFJOdkhCVE5WT3FkUEc0THF3MEZNOU1scFdfYXRuNXFmcjBKWG9BMW1kZG5KTmI1U2RJcm83QUxYRmpMMm9neUczbTdCM21DbXFRclEtdmFqVnh4REQyYTJIQXVlTTdHSU9MUXc2a0RDaTFIb2QteGNWNWtLS2JiVnZfeVUyd0lybFhzc1NFN2t3NXoweWRoOWpNUVczalVsM0NQWTZmZVBRWDBmZnNQR0M1Y1JfQThiN1ZwQjJObUhuc2o?oc=5",
-          "source": "The GW Hatchet",
-          "category": "research",
-          "category_label": "Research & Papers",
-          "published_display": "Dec 10, 2026",
-          "published_iso": "2026-12-10T22:21:48Z",
-          "summary": "Faculty-led AI research initiative announces new leadership structure to support interdisciplinary research The GW Hatchet",
-          "ethics_tags": [],
-          "trend_score": 0
+          "trend_score": 46
         }
       ],
       "folder_items": [
+        {
+          "title": "Anthropic warns that AI research automation risks are becoming harder to assess",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
+          "source": "Security Affairs",
+          "category": "research",
+          "category_label": "Research & Papers",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T18:37:13Z",
+          "summary": "Anthropic warns that AI research automation risks are becoming harder to assess Security Affairs",
+          "ethics_tags": [],
+          "trend_score": 46
+        },
         {
           "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXc5RnJScndjOVprN0tuRVFjZWtSQ0dIQVhXZjNHRnFIZU44R3hSaXU2c1k3dnVhamFlZUU2R1M3MVU3aTl4anV5aVNha2QtdTZnUTZYVVN4RTJ3N0RGbFAwbHZFRm0yM3ZOTTBxOEtXcVhxZ052U1JfaWt0enB5QVA2aVBSOHdGdER0N2pFaWVSNFQzWndGRjZVMk5yMnFKNE9hM0RCb0RKZENGLTFUeW1tT2VkejcxUUx5WXdNQ0hIOGRPV0tOX21R?oc=5",
@@ -534,7 +559,7 @@
           "published_iso": "2026-12-11T12:29:30Z",
           "summary": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold The Decoder",
           "ethics_tags": [],
-          "trend_score": 47
+          "trend_score": 46
         },
         {
           "title": "Anthropic raises AI research risk to 'uncertain,' delays next model training",
@@ -546,26 +571,14 @@
           "published_iso": "2026-12-11T12:21:19Z",
           "summary": "Anthropic raises AI research risk to 'uncertain,' delays next model training Quartz",
           "ethics_tags": [],
-          "trend_score": 47
-        },
-        {
-          "title": "Anthropic Raises Its AI Research Risk Rating From Low to Uncertain",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemlnYWVnejMwa3RlaHQ0SkNTbTVOMmxFN0IxcnNNVGd1bVc3NnctX0dWZUFZdl9tVGdOVlZiM2VwdllhbUoxSmcwclpLbkNRTFg4bkV6YXNfVlF1ZXkwT210R0dDUVdmWC11dWNhTEVhd2JwZnRhenFqQXl5MHM2bk43dEtNYVlOZDdCckR2dmtaMHVna1RtMVIybWM2U3JPdDh0TG14WTBkM1JQY2FR?oc=5",
-          "source": "Technology Org",
-          "category": "research",
-          "category_label": "Research & Papers",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T09:57:00Z",
-          "summary": "Anthropic Raises Its AI Research Risk Rating From Low to Uncertain Technology Org",
-          "ethics_tags": [],
-          "trend_score": 47
+          "trend_score": 46
         }
       ],
       "subcategories": [
         {
           "key": "language",
           "label": "Language Models",
-          "count": 2,
+          "count": 3,
           "folder_items": [
             {
               "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
@@ -577,7 +590,19 @@
               "published_iso": "2026-12-11T08:11:14Z",
               "summary": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch? alphaXiv",
               "ethics_tags": [],
-              "trend_score": 12
+              "trend_score": 15
+            },
+            {
+              "title": "Study Finds Similar Collapse Patterns Across Three Language Model Families",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUEzbGptVEloMHdrSklZMHN2NEdyandERmdvWDJVVm9VWm0xN2RCMTlYSEc5Y1FuV2I0UkNoTXN0TWZZZVBuaExmS3MxdjZOdXhDbnhYT1AtTjdMNGZNWjdzN3VQY00zX0NJWk83aURlUEgtMG9xYmNENWtYUzY0dzZTQXV2Y3FaM1JwN0gydXhNN21OTkNwY3F1VmloVGVk?oc=5",
+              "source": "Bioengineer.org",
+              "category": "research",
+              "category_label": "Research & Papers",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T19:18:42Z",
+              "summary": "Study Finds Similar Collapse Patterns Across Three Language Model Families Bioengineer.org",
+              "ethics_tags": [],
+              "trend_score": 0
             },
             {
               "title": "Meet Molmo3-8B: An Open Vision-Language Model for Spatial and 3D Understanding",
@@ -596,8 +621,20 @@
         {
           "key": "applied",
           "label": "Applied AI",
-          "count": 12,
+          "count": 11,
           "folder_items": [
+            {
+              "title": "Anthropic warns that AI research automation risks are becoming harder to assess",
+              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
+              "source": "Security Affairs",
+              "category": "research",
+              "category_label": "Research & Papers",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T18:37:13Z",
+              "summary": "Anthropic warns that AI research automation risks are becoming harder to assess Security Affairs",
+              "ethics_tags": [],
+              "trend_score": 46
+            },
             {
               "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
               "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXc5RnJScndjOVprN0tuRVFjZWtSQ0dIQVhXZjNHRnFIZU44R3hSaXU2c1k3dnVhamFlZUU2R1M3MVU3aTl4anV5aVNha2QtdTZnUTZYVVN4RTJ3N0RGbFAwbHZFRm0yM3ZOTTBxOEtXcVhxZ052U1JfaWt0enB5QVA2aVBSOHdGdER0N2pFaWVSNFQzWndGRjZVMk5yMnFKNE9hM0RCb0RKZENGLTFUeW1tT2VkejcxUUx5WXdNQ0hIOGRPV0tOX21R?oc=5",
@@ -608,7 +645,7 @@
               "published_iso": "2026-12-11T12:29:30Z",
               "summary": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold The Decoder",
               "ethics_tags": [],
-              "trend_score": 47
+              "trend_score": 46
             },
             {
               "title": "Anthropic raises AI research risk to 'uncertain,' delays next model training",
@@ -620,19 +657,7 @@
               "published_iso": "2026-12-11T12:21:19Z",
               "summary": "Anthropic raises AI research risk to 'uncertain,' delays next model training Quartz",
               "ethics_tags": [],
-              "trend_score": 47
-            },
-            {
-              "title": "Anthropic Raises Its AI Research Risk Rating From Low to Uncertain",
-              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemlnYWVnejMwa3RlaHQ0SkNTbTVOMmxFN0IxcnNNVGd1bVc3NnctX0dWZUFZdl9tVGdOVlZiM2VwdllhbUoxSmcwclpLbkNRTFg4bkV6YXNfVlF1ZXkwT210R0dDUVdmWC11dWNhTEVhd2JwZnRhenFqQXl5MHM2bk43dEtNYVlOZDdCckR2dmtaMHVna1RtMVIybWM2U3JPdDh0TG14WTBkM1JQY2FR?oc=5",
-              "source": "Technology Org",
-              "category": "research",
-              "category_label": "Research & Papers",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T09:57:00Z",
-              "summary": "Anthropic Raises Its AI Research Risk Rating From Low to Uncertain Technology Org",
-              "ethics_tags": [],
-              "trend_score": 47
+              "trend_score": 46
             }
           ]
         }
@@ -642,257 +667,264 @@
       "label": "Community & Discussion",
       "items": [
         {
-          "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
-          "link": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html",
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
           "source": "Web",
           "category": "community",
           "category_label": "Community & Discussion",
           "published_display": "Dec 12, 2026",
-          "published_iso": "2026-12-12T05:27:03Z",
-          "summary": "2 points, 1 comments on Hacker News.",
+          "published_iso": "2026-12-12T21:18:38Z",
+          "summary": "2 points, 0 comments on Hacker News.",
+          "ethics_tags": [],
+          "trend_score": 15
+        },
+        {
+          "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
+          "link": "https://news.ycombinator.com/item?id=50869595",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T21:06:02Z",
+          "summary": "3 points, 0 comments on Hacker News.",
+          "ethics_tags": [],
+          "trend_score": 0
+        },
+        {
+          "title": "Paintings, Creative Destruction and Generative AI",
+          "link": "https://www.datagubbe.se/aisludge/",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T20:55:17Z",
+          "summary": "4 points, 0 comments on Hacker News.",
+          "ethics_tags": [],
+          "trend_score": 0
+        },
+        {
+          "title": "Anorak: A Gitea fork where AI agents work right inside your Git repos",
+          "link": "https://anorak.sh",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T19:33:20Z",
+          "summary": "3 points, 0 comments on Hacker News.",
+          "ethics_tags": [],
+          "trend_score": 15
+        },
+        {
+          "title": "A small business view on AI regulation – open letter",
+          "link": "https://andrewjneumann.com/thinking/open-letter-ai/",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T19:10:12Z",
+          "summary": "2 points, 0 comments on Hacker News.",
           "ethics_tags": [
-            "Energy & Environment"
+            "Regulation & Governance"
           ],
-          "trend_score": 52
+          "trend_score": 23
         },
         {
-          "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-          "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+          "title": "Exploration of LLMs, EEG and behavioral data to support attention and sleep",
+          "link": "https://arxiv.org/abs/2408.07822",
           "source": "Web",
           "category": "community",
           "category_label": "Community & Discussion",
           "published_display": "Dec 12, 2026",
-          "published_iso": "2026-12-12T03:23:44Z",
-          "summary": "1 points, 0 comments on Hacker News.",
-          "ethics_tags": [],
-          "trend_score": 0
-        },
-        {
-          "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-          "link": "https://eraofai.org/",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 12, 2026",
-          "published_iso": "2026-12-12T01:34:36Z",
-          "summary": "33 points, 12 comments on Hacker News.",
-          "ethics_tags": [],
-          "trend_score": 0
-        },
-        {
-          "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
-          "link": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 12, 2026",
-          "published_iso": "2026-12-12T01:27:55Z",
-          "summary": "9 points, 1 comments on Hacker News.",
-          "ethics_tags": [],
-          "trend_score": 12
-        },
-        {
-          "title": "Sovereign EU LLM gateway that even lawyers, doctors and priests can use",
-          "link": "https://www.noirdoc.de/en/",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T22:46:00Z",
-          "summary": "1 points, 0 comments on Hacker News.",
-          "ethics_tags": [],
-          "trend_score": 0
-        },
-        {
-          "title": "OpenAI is looking to IPO in early 2027",
-          "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T22:14:12Z",
-          "summary": "11 points, 0 comments on Hacker News.",
-          "ethics_tags": [],
-          "trend_score": 36
-        },
-        {
-          "title": "Show HN: I audited 100 top domains' robots.txt and /llms.txt (CSV, script)",
-          "link": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T20:50:40Z",
-          "summary": "1 points, 0 comments on Hacker News.",
-          "ethics_tags": [
-            "Transparency & Accountability"
-          ],
-          "trend_score": 0
-        },
-        {
-          "title": "LLMs asked to forecast the Nasdaq-100 mostly repeat yesterday's move",
-          "link": "https://blog.aperiodic.io/p/quant-reads-weekly-3-llm-forecasts-extrapolate",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T20:24:35Z",
-          "summary": "2 points, 1 comments on Hacker News.",
-          "ethics_tags": [],
-          "trend_score": 0
-        },
-        {
-          "title": "Fine-tuning billion-parameter LLMs with pure evolution and zero backprop",
-          "link": "https://twitter.com/HowToPrompt__/status/2131288777243165014",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T19:32:11Z",
-          "summary": "1 points, 1 comments on Hacker News.",
-          "ethics_tags": [],
-          "trend_score": 0
-        },
-        {
-          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "link": "https://arxiv.org/abs/2509.24372",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T17:12:56Z",
-          "summary": "193 points, 39 comments on Hacker News.",
-          "ethics_tags": [],
-          "trend_score": 0
-        },
-        {
-          "title": "Things I Find Dumb About llms.txt",
-          "link": "https://toast.al/posts/techlore/2026-12-09_llms-txt-wtf/",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T17:01:06Z",
+          "published_iso": "2026-12-12T18:50:54Z",
           "summary": "2 points, 0 comments on Hacker News.",
           "ethics_tags": [],
           "trend_score": 0
         },
         {
-          "title": "Turkey's TÜBİTAK releases Bilge: open Turkish-first LLMs that think in Turkish",
-          "link": "https://www.bilge.gov.tr/home/",
+          "title": "Show HN: LLM VRAM and Decode Roofline Calculator (Presets and HF Config.json)",
+          "link": "https://www.educatum.com/tools/llm-vram-calculator/",
           "source": "Web",
           "category": "community",
           "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T16:47:09Z",
-          "summary": "2 points, 0 comments on Hacker News.",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T18:31:59Z",
+          "summary": "2 points, 1 comments on Hacker News.",
           "ethics_tags": [],
           "trend_score": 0
         },
         {
-          "title": "Show HN: I found a use for the Touch Bar – my Claude and Codex limits",
-          "link": "https://github.com/Genesius001/touchbar-layers",
+          "title": "Tiny Wars: Red Alert multiplayer game using Claude",
+          "link": "https://claude.ai/artifact/AuKpfFjN1dJmQdDRM7SqP6",
           "source": "Web",
           "category": "community",
           "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T16:37:08Z",
-          "summary": "1 points, 0 comments on Hacker News.",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T18:10:47Z",
+          "summary": "4 points, 3 comments on Hacker News.",
           "ethics_tags": [],
           "trend_score": 16
         },
         {
-          "title": "Who watches the watchmen? The limits of LLM-as-a-judge",
-          "link": "https://firstprinciples.com/blog/who-watches-the-watchmen-the-limits-of-llm-as-a-judge/",
+          "title": "LLMs on Urbit",
+          "link": "https://urbit.org/blog/llms-on-urbit",
           "source": "Web",
           "category": "community",
           "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T15:17:12Z",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T18:10:34Z",
+          "summary": "3 points, 1 comments on Hacker News.",
+          "ethics_tags": [],
+          "trend_score": 0
+        },
+        {
+          "title": "Competition Finding Universal Jailbreak Backdoors in Aligned LLMs",
+          "link": "https://arxiv.org/abs/2404.14461",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T17:50:36Z",
           "summary": "2 points, 0 comments on Hacker News.",
+          "ethics_tags": [
+            "Safety & Alignment"
+          ],
+          "trend_score": 0
+        },
+        {
+          "title": "Five Questions for Putting an LLM in Production",
+          "link": "https://rex.mindmeld360.com/blog/five-questions-llm-in-production",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T17:42:00Z",
+          "summary": "2 points, 0 comments on Hacker News.",
+          "ethics_tags": [],
+          "trend_score": 0
+        },
+        {
+          "title": "Comparison of Fine-Tuning Methods for LLMs in Clinical Medicine by SFT and DPO",
+          "link": "https://www.jmir.org/2025/1/e76048",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T17:21:53Z",
+          "summary": "4 points, 0 comments on Hacker News.",
+          "ethics_tags": [],
+          "trend_score": 0
+        },
+        {
+          "title": "LLM Customization and Fine-Tuning",
+          "link": "https://www.manning.com/books/llm-customization-and-fine-tuning",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T17:14:38Z",
+          "summary": "3 points, 0 comments on Hacker News.",
+          "ethics_tags": [],
+          "trend_score": 0
+        },
+        {
+          "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+          "link": "https://github.com/rithvik-708/turbo.cpp",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T16:12:51Z",
+          "summary": "3 points, 0 comments on Hacker News.",
           "ethics_tags": [],
           "trend_score": 0
         }
       ],
       "folder_items": [
         {
-          "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
-          "link": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html",
+          "title": "A small business view on AI regulation – open letter",
+          "link": "https://andrewjneumann.com/thinking/open-letter-ai/",
           "source": "Web",
           "category": "community",
           "category_label": "Community & Discussion",
           "published_display": "Dec 12, 2026",
-          "published_iso": "2026-12-12T05:27:03Z",
-          "summary": "2 points, 1 comments on Hacker News.",
+          "published_iso": "2026-12-12T19:10:12Z",
+          "summary": "2 points, 0 comments on Hacker News.",
           "ethics_tags": [
-            "Energy & Environment"
+            "Regulation & Governance"
           ],
-          "trend_score": 52
+          "trend_score": 23
         },
         {
-          "title": "OpenAI is looking to IPO in early 2027",
-          "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+          "title": "Tiny Wars: Red Alert multiplayer game using Claude",
+          "link": "https://claude.ai/artifact/AuKpfFjN1dJmQdDRM7SqP6",
           "source": "Web",
           "category": "community",
           "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T22:14:12Z",
-          "summary": "11 points, 0 comments on Hacker News.",
-          "ethics_tags": [],
-          "trend_score": 36
-        },
-        {
-          "title": "Show HN: I found a use for the Touch Bar – my Claude and Codex limits",
-          "link": "https://github.com/Genesius001/touchbar-layers",
-          "source": "Web",
-          "category": "community",
-          "category_label": "Community & Discussion",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T16:37:08Z",
-          "summary": "1 points, 0 comments on Hacker News.",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T18:10:47Z",
+          "summary": "4 points, 3 comments on Hacker News.",
           "ethics_tags": [],
           "trend_score": 16
+        },
+        {
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "source": "Web",
+          "category": "community",
+          "category_label": "Community & Discussion",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T21:18:38Z",
+          "summary": "2 points, 0 comments on Hacker News.",
+          "ethics_tags": [],
+          "trend_score": 15
         }
       ],
       "subcategories": [
         {
           "key": "tools",
           "label": "Tools & Projects",
-          "count": 4,
+          "count": 2,
           "folder_items": [
             {
-              "title": "Show HN: I found a use for the Touch Bar – my Claude and Codex limits",
-              "link": "https://github.com/Genesius001/touchbar-layers",
-              "source": "Web",
-              "category": "community",
-              "category_label": "Community & Discussion",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T16:37:08Z",
-              "summary": "1 points, 0 comments on Hacker News.",
-              "ethics_tags": [],
-              "trend_score": 16
-            },
-            {
-              "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
-              "link": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+              "title": "Show HN: LLM VRAM and Decode Roofline Calculator (Presets and HF Config.json)",
+              "link": "https://www.educatum.com/tools/llm-vram-calculator/",
               "source": "Web",
               "category": "community",
               "category_label": "Community & Discussion",
               "published_display": "Dec 12, 2026",
-              "published_iso": "2026-12-12T01:27:55Z",
-              "summary": "9 points, 1 comments on Hacker News.",
+              "published_iso": "2026-12-12T18:31:59Z",
+              "summary": "2 points, 1 comments on Hacker News.",
               "ethics_tags": [],
-              "trend_score": 12
+              "trend_score": 0
             },
             {
-              "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-              "link": "https://eraofai.org/",
+              "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+              "link": "https://github.com/rithvik-708/turbo.cpp",
               "source": "Web",
               "category": "community",
               "category_label": "Community & Discussion",
               "published_display": "Dec 12, 2026",
-              "published_iso": "2026-12-12T01:34:36Z",
-              "summary": "33 points, 12 comments on Hacker News.",
+              "published_iso": "2026-12-12T16:12:51Z",
+              "summary": "3 points, 0 comments on Hacker News.",
+              "ethics_tags": [],
+              "trend_score": 0
+            }
+          ]
+        },
+        {
+          "key": "research",
+          "label": "Research Discussion",
+          "count": 1,
+          "folder_items": [
+            {
+              "title": "Comparison of Fine-Tuning Methods for LLMs in Clinical Medicine by SFT and DPO",
+              "link": "https://www.jmir.org/2025/1/e76048",
+              "source": "Web",
+              "category": "community",
+              "category_label": "Community & Discussion",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T17:21:53Z",
+              "summary": "4 points, 0 comments on Hacker News.",
               "ethics_tags": [],
               "trend_score": 0
             }
@@ -901,76 +933,64 @@
         {
           "key": "industry",
           "label": "Industry Debate",
-          "count": 2,
+          "count": 1,
           "folder_items": [
             {
-              "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
-              "link": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html",
+              "title": "A small business view on AI regulation – open letter",
+              "link": "https://andrewjneumann.com/thinking/open-letter-ai/",
               "source": "Web",
               "category": "community",
               "category_label": "Community & Discussion",
               "published_display": "Dec 12, 2026",
-              "published_iso": "2026-12-12T05:27:03Z",
-              "summary": "2 points, 1 comments on Hacker News.",
+              "published_iso": "2026-12-12T19:10:12Z",
+              "summary": "2 points, 0 comments on Hacker News.",
               "ethics_tags": [
-                "Energy & Environment"
+                "Regulation & Governance"
               ],
-              "trend_score": 52
-            },
-            {
-              "title": "OpenAI is looking to IPO in early 2027",
-              "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-              "source": "Web",
-              "category": "community",
-              "category_label": "Community & Discussion",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T22:14:12Z",
-              "summary": "11 points, 0 comments on Hacker News.",
-              "ethics_tags": [],
-              "trend_score": 36
+              "trend_score": 23
             }
           ]
         },
         {
           "key": "pulse",
           "label": "Community Pulse",
-          "count": 8,
+          "count": 10,
           "folder_items": [
             {
-              "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-              "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+              "title": "Tiny Wars: Red Alert multiplayer game using Claude",
+              "link": "https://claude.ai/artifact/AuKpfFjN1dJmQdDRM7SqP6",
               "source": "Web",
               "category": "community",
               "category_label": "Community & Discussion",
               "published_display": "Dec 12, 2026",
-              "published_iso": "2026-12-12T03:23:44Z",
-              "summary": "1 points, 0 comments on Hacker News.",
+              "published_iso": "2026-12-12T18:10:47Z",
+              "summary": "4 points, 3 comments on Hacker News.",
               "ethics_tags": [],
-              "trend_score": 0
+              "trend_score": 16
             },
             {
-              "title": "Sovereign EU LLM gateway that even lawyers, doctors and priests can use",
-              "link": "https://www.noirdoc.de/en/",
+              "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+              "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
               "source": "Web",
               "category": "community",
               "category_label": "Community & Discussion",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T22:46:00Z",
-              "summary": "1 points, 0 comments on Hacker News.",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T21:18:38Z",
+              "summary": "2 points, 0 comments on Hacker News.",
               "ethics_tags": [],
-              "trend_score": 0
+              "trend_score": 15
             },
             {
-              "title": "LLMs asked to forecast the Nasdaq-100 mostly repeat yesterday's move",
-              "link": "https://blog.aperiodic.io/p/quant-reads-weekly-3-llm-forecasts-extrapolate",
+              "title": "Anorak: A Gitea fork where AI agents work right inside your Git repos",
+              "link": "https://anorak.sh",
               "source": "Web",
               "category": "community",
               "category_label": "Community & Discussion",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T20:24:35Z",
-              "summary": "2 points, 1 comments on Hacker News.",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T19:33:20Z",
+              "summary": "3 points, 0 comments on Hacker News.",
               "ethics_tags": [],
-              "trend_score": 0
+              "trend_score": 15
             }
           ]
         }
@@ -979,6 +999,42 @@
     "business": {
       "label": "Business & Funding",
       "items": [
+        {
+          "title": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0NmZGlkSnVNSGJ5bXVGU3lfR2RELVRWdnFwTzVQTlotSEsxM1Z5dWRJaWNlc3djdk5fcEhxVVpKYjA1R00zdGVjUFFic1lRbW1kWUhzNVFVX3lrLUExS1pYMGRQOTNIYXd4dkFKbkZQNTdIRTA0eVFLZm1yV1VQOGVOZjNCaUE?oc=5",
+          "source": "TIKR.com",
+          "category": "business",
+          "category_label": "Business & Funding",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T15:45:00Z",
+          "summary": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle TIKR.com",
+          "ethics_tags": [],
+          "trend_score": 38
+        },
+        {
+          "title": "Commerce Secretary Lutnick calling GOP senators to accuse Bessent of letting China get AI chips: report",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX2tZTzNWSGFVbEJ2LWN4bmNuclV1eXVmTDdQMXJ4b01YZ0ZTQzY2SEl3ZHJTLTFMMEVYUkRIcVNudlh4aTVORU05UHJjaWFhcGU2X1ZuRGxPZEtrMXhGeWVTdjlZSUw2VGg3MWhIcktKVjhWT29yT3FHdUwxSFFJS0M0S1RiRGhDVkJVTHR6MjZZZ29paWNubkxEVE5IdXlMZ0ZnMDR4eERSdlg2dFhEY3BLbkpIUm9oMDlkQzRmYw?oc=5",
+          "source": "New York Post",
+          "category": "business",
+          "category_label": "Business & Funding",
+          "published_display": "Dec 11, 2026",
+          "published_iso": "2026-12-11T22:47:00Z",
+          "summary": "Commerce Secretary Lutnick calling GOP senators to accuse Bessent of letting China get AI chips: report New York Post",
+          "ethics_tags": [],
+          "trend_score": 38
+        },
+        {
+          "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5",
+          "source": "Investor's Business Daily",
+          "category": "business",
+          "category_label": "Business & Funding",
+          "published_display": "Dec 11, 2026",
+          "published_iso": "2026-12-11T21:30:00Z",
+          "summary": "Nvidia Makes Changes To Block China's Access To Its AI Chips Investor's Business Daily",
+          "ethics_tags": [],
+          "trend_score": 60
+        },
         {
           "title": "Nvidia to rent AI chips abroad, taking on hardware risk amid US export curbs",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1Zhb0NJSWtJUG0xQ2pmYU9KZnhxaGV6OFYtQjFyR0kzUEhpSjF2X2Ffb3RVMml2eXdfUHlIQ2xaTnpFcDF2RXEwengzYTk2T2tSSl9BQlpKRzFod0wwOG5hd2FNMlFJZFRnWi0yZHNpaFR1S0RFZWhBYXRBUHVULVJiNFFubU5SRkp4N1g3LVZWajRMaU9jQ2N0Q0Ridw?oc=5",
@@ -989,7 +1045,19 @@
           "published_iso": "2026-12-11T20:23:19Z",
           "summary": "Nvidia to rent AI chips abroad, taking on hardware risk amid US export curbs China Labour Bulletin",
           "ethics_tags": [],
-          "trend_score": 53
+          "trend_score": 60
+        },
+        {
+          "title": "Nvidia will lease its latest AI chips — what is behind this decision",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzRSSzM3RUJLN3R3eEtBUzZNSFF4TXBrYWhmbXBVZGplcXJmYS00NmhnOW1SWnJNVUZXUnUxT1dkb0luVFF3ZDI0SXp5d0gxSEktdVFiQzFYVGlqNmdIYUxTMWFpTVJwcmFqUjduckdKUHo4YjRjdlVDRHRqZnZhdkFaWnY5SXgxOEpSbjFJbzBEQknSAZIBQVVfeXFMTTV2TFJpWlgzR3UtalRMX1NBZ3U1V0g0Ry0yRDFiOExjQXZZMWtjWHg5QzZDUXV4SVZLMUZIcVRYbEdWS05SSENFSlI3d3Faekg3X3pmcXFXOGoxTk96X0FXMVVHOFNSZTY1dERmZjNsVnJJWUtfc3FyRTFoUWRTbENxSExfRmxDdTRybjhkRzV2MEE?oc=5",
+          "source": "Українські Національні Новини (УНН)",
+          "category": "business",
+          "category_label": "Business & Funding",
+          "published_display": "Dec 11, 2026",
+          "published_iso": "2026-12-11T20:20:26Z",
+          "summary": "Nvidia will lease its latest AI chips — what is behind this decision Українські Національні Новини (УНН)",
+          "ethics_tags": [],
+          "trend_score": 60
         },
         {
           "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
@@ -1001,7 +1069,7 @@
           "published_iso": "2026-12-11T18:47:10Z",
           "summary": "Why the U.S. wants to keep advanced AI chips out of China's hands PBS",
           "ethics_tags": [],
-          "trend_score": 34
+          "trend_score": 38
         },
         {
           "title": "Shutting the Back Door to Beijing: How Weak Export Enforcement Let America’s Most Advanced AI Chips Reach China",
@@ -1013,7 +1081,7 @@
           "published_iso": "2026-12-11T18:00:13Z",
           "summary": "Shutting the Back Door to Beijing: How Weak Export Enforcement Let America’s Most Advanced AI Chips Reach China The Heritage Foundation",
           "ethics_tags": [],
-          "trend_score": 34
+          "trend_score": 38
         },
         {
           "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin",
@@ -1027,7 +1095,7 @@
           "ethics_tags": [
             "Regulation & Governance"
           ],
-          "trend_score": 53
+          "trend_score": 60
         },
         {
           "title": "China's access to AI chips is equivalent to a nuclear weapon, Katie Miller says",
@@ -1039,7 +1107,7 @@
           "published_iso": "2026-12-11T15:23:46Z",
           "summary": "China's access to AI chips is equivalent to a nuclear weapon, Katie Miller says Fox Business",
           "ethics_tags": [],
-          "trend_score": 34
+          "trend_score": 38
         },
         {
           "title": "Nvidia to stop selling AI chips to some customers in 'stunning' change",
@@ -1051,7 +1119,7 @@
           "published_iso": "2026-12-11T11:56:30Z",
           "summary": "Nvidia to stop selling AI chips to some customers in 'stunning' change Sky News",
           "ethics_tags": [],
-          "trend_score": 53
+          "trend_score": 60
         },
         {
           "title": "This Week In AI Chips - Quantum Computing Boosted by AI Collaboration Advances",
@@ -1065,7 +1133,7 @@
           "ethics_tags": [
             "Labor & Jobs"
           ],
-          "trend_score": 34
+          "trend_score": 38
         },
         {
           "title": "Nvidia chief pledges new safeguards to prevent AI chips reaching China",
@@ -1077,19 +1145,7 @@
           "published_iso": "2026-12-11T08:14:39Z",
           "summary": "Nvidia chief pledges new safeguards to prevent AI chips reaching China Euronews.com",
           "ethics_tags": [],
-          "trend_score": 53
-        },
-        {
-          "title": "Ceres Raises $65M for Photonic AI Chips",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTjJ1MnhxOU9la1JGWnM0ZmlSdGo4VE5NUTg3bEtaWXNoOWpZVUQxdVdWMXFsSTN6VEYxRnVGaE1nYlFCQ1haYUsycEdkTkVGTk9JVmlHbUVGV2tzMzNPSjFkbVJuQUV3WjdpOGpxWU84TUxlZGNVUkRnN1cyaUlBRHh2RmpHNHUwR04ydVBWSW42Zw?oc=5",
-          "source": "Briefs Finance",
-          "category": "business",
-          "category_label": "Business & Funding",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T04:00:00Z",
-          "summary": "Ceres Raises $65M for Photonic AI Chips Briefs Finance",
-          "ethics_tags": [],
-          "trend_score": 34
+          "trend_score": 60
         },
         {
           "title": "Nvidia to keep ownership of some exported AI chips as lawmakers' criticism continues",
@@ -1101,7 +1157,7 @@
           "published_iso": "2026-12-11T02:22:31Z",
           "summary": "Nvidia to keep ownership of some exported AI chips as lawmakers' criticism continues investingLive",
           "ethics_tags": [],
-          "trend_score": 53
+          "trend_score": 60
         },
         {
           "title": "JD Vance warns China could remotely access Nvidia AI chips",
@@ -1113,48 +1169,22 @@
           "published_iso": "2026-12-10T22:03:12Z",
           "summary": "JD Vance warns China could remotely access Nvidia AI chips Fox Business",
           "ethics_tags": [],
-          "trend_score": 53
-        },
-        {
-          "title": "Watch How China Is Trying to Catch Up on AI Chips",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaU1sbUxXQmdkRHQtR25mOVR2U2w3ay1PTURqdnZiazRCTmdmMGlMR1Z3Qy1DZzN1cWNKdy05VDFTOXVpOFplUXlGMnJnMGlYMjBPckxwaGdIT3lhVlIzdF8yUFREM08zanROR2ZzbnpQQWhDd25DZXdncVE4WVRCbVhtWEtkWG9XcVNvQUV1Qmk1amlLQmE2U3NmTnVKTWM?oc=5",
-          "source": "Bloomberg",
-          "category": "business",
-          "category_label": "Business & Funding",
-          "published_display": "Dec 10, 2026",
-          "published_iso": "2026-12-10T22:01:33Z",
-          "summary": "Watch How China Is Trying to Catch Up on AI Chips Bloomberg",
-          "ethics_tags": [],
-          "trend_score": 34
-        },
-        {
-          "title": "Kalray stops selling its own AI chips and starts licensing the networking parts",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3JFNlpMdHN5OWV3Mmx3Ums5T1Noa2pTMmNlbnMyWVZjZTdkeFJOekppSHhLTElTRkliRFlGa21uMS1rRjBOUDF1ZWlEaS1XYWEtc3hjTkdqVWk5YzNNRVhFZ1Y0RkcxR2lXSWgtUzJXTUxMSHR0VFhvMzhIcjA2eGNHWWlqVW5ZNUd2NVJUdmdhdG9GVjVfSE5iR1QxVVhZWmdoYzFhc01VT1k?oc=5",
-          "source": "Startup Fortune",
-          "category": "business",
-          "category_label": "Business & Funding",
-          "published_display": "Dec 10, 2026",
-          "published_iso": "2026-12-10T20:53:12Z",
-          "summary": "Kalray stops selling its own AI chips and starts licensing the networking parts Startup Fortune",
-          "ethics_tags": [
-            "Copyright & IP"
-          ],
-          "trend_score": 34
-        },
-        {
-          "title": "Nvidia vows tighter control of AI chips after China smuggling scandal",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTdaNTNwUEFiT2dscUZxeW9hWnlieVFfM2ROR2ZMX0ZUUElKQUU5anlvU2ZfOGxWRE9lYmRCTG05SDNOTUFWaGFiLWc2VXVrMlVROHdPQlRwb0h4cGNiSjJCYWdZZncxeFc1dGxGbUViRkxNcE5HR1lKdEtiNGpFaXZaRzBweTBkVG41Q0d2U3F2cm5lZ1ZqcXExT3dwajhwalo1NA?oc=5",
-          "source": "The Telegraph",
-          "category": "business",
-          "category_label": "Business & Funding",
-          "published_display": "Dec 10, 2026",
-          "published_iso": "2026-12-10T20:28:00Z",
-          "summary": "Nvidia vows tighter control of AI chips after China smuggling scandal The Telegraph",
-          "ethics_tags": [],
-          "trend_score": 53
+          "trend_score": 60
         }
       ],
       "folder_items": [
+        {
+          "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5",
+          "source": "Investor's Business Daily",
+          "category": "business",
+          "category_label": "Business & Funding",
+          "published_display": "Dec 11, 2026",
+          "published_iso": "2026-12-11T21:30:00Z",
+          "summary": "Nvidia Makes Changes To Block China's Access To Its AI Chips Investor's Business Daily",
+          "ethics_tags": [],
+          "trend_score": 60
+        },
         {
           "title": "Nvidia to rent AI chips abroad, taking on hardware risk amid US export curbs",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1Zhb0NJSWtJUG0xQ2pmYU9KZnhxaGV6OFYtQjFyR0kzUEhpSjF2X2Ffb3RVMml2eXdfUHlIQ2xaTnpFcDF2RXEwengzYTk2T2tSSl9BQlpKRzFod0wwOG5hd2FNMlFJZFRnWi0yZHNpaFR1S0RFZWhBYXRBUHVULVJiNFFubU5SRkp4N1g3LVZWajRMaU9jQ2N0Q0Ridw?oc=5",
@@ -1165,41 +1195,39 @@
           "published_iso": "2026-12-11T20:23:19Z",
           "summary": "Nvidia to rent AI chips abroad, taking on hardware risk amid US export curbs China Labour Bulletin",
           "ethics_tags": [],
-          "trend_score": 53
+          "trend_score": 60
         },
         {
-          "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin",
-          "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
-          "source": "Tom's Hardware",
+          "title": "Nvidia will lease its latest AI chips — what is behind this decision",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzRSSzM3RUJLN3R3eEtBUzZNSFF4TXBrYWhmbXBVZGplcXJmYS00NmhnOW1SWnJNVUZXUnUxT1dkb0luVFF3ZDI0SXp5d0gxSEktdVFiQzFYVGlqNmdIYUxTMWFpTVJwcmFqUjduckdKUHo4YjRjdlVDRHRqZnZhdkFaWnY5SXgxOEpSbjFJbzBEQknSAZIBQVVfeXFMTTV2TFJpWlgzR3UtalRMX1NBZ3U1V0g0Ry0yRDFiOExjQXZZMWtjWHg5QzZDUXV4SVZLMUZIcVRYbEdWS05SSENFSlI3d3Faekg3X3pmcXFXOGoxTk96X0FXMVVHOFNSZTY1dERmZjNsVnJJWUtfc3FyRTFoUWRTbENxSExfRmxDdTRybjhkRzV2MEE?oc=5",
+          "source": "Українські Національні Новини (УНН)",
           "category": "business",
           "category_label": "Business & Funding",
           "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T17:49:54Z",
-          "summary": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting…",
-          "ethics_tags": [
-            "Regulation & Governance"
-          ],
-          "trend_score": 53
-        },
-        {
-          "title": "Nvidia to stop selling AI chips to some customers in 'stunning' change",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdmVEFuVHYzUmozcnZXd2F2VlFYcjgyZ19yNTlFWHZpeHc2aV9KdGZuS0xvekFfRDNzQ0NlejlFdDdZQ3RKQjdaeFhYMXg4X2dnVWFoWFZvcXROYm5YeUk1U1JYUTFRVW0xX3JCY1A2NHVVTl9uU01mTU1xSUVTWkVERXUxcWxIZUVxV1Z2WmlWdTFhczhFMU1aVGVNdUYwUS1uSGFoMA?oc=5",
-          "source": "Sky News",
-          "category": "business",
-          "category_label": "Business & Funding",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T11:56:30Z",
-          "summary": "Nvidia to stop selling AI chips to some customers in 'stunning' change Sky News",
+          "published_iso": "2026-12-11T20:20:26Z",
+          "summary": "Nvidia will lease its latest AI chips — what is behind this decision Українські Національні Новини (УНН)",
           "ethics_tags": [],
-          "trend_score": 53
+          "trend_score": 60
         }
       ],
       "subcategories": [
         {
           "key": "funding",
           "label": "Funding & Venture",
-          "count": 1,
+          "count": 2,
           "folder_items": [
+            {
+              "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5",
+              "source": "Investor's Business Daily",
+              "category": "business",
+              "category_label": "Business & Funding",
+              "published_display": "Dec 11, 2026",
+              "published_iso": "2026-12-11T21:30:00Z",
+              "summary": "Nvidia Makes Changes To Block China's Access To Its AI Chips Investor's Business Daily",
+              "ethics_tags": [],
+              "trend_score": 60
+            },
             {
               "title": "Nvidia to keep ownership of some exported AI chips as lawmakers' criticism continues",
               "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGZ6b3JoSlBGSHNFYVBHV1gwb0V1NUR2QzJIRFVRamZjU3p2N1NHT3dBQVJpTHRpMHQ2allwT1FfZ3puMjMydFFEX2prQ1loZmZOSEdsVWFaa2FxaFdCdUFZcG1hVW9SVkFvZTJoV0J2S2kzN0hHTFRnZnk0cjNZX2xlV1g1a1pCNzNUMWRzaDJHSk5FTC1iS19jQXVIVlpEMDNaWngzVmpSQk51ZVFfUzl4X2k0S2F6?oc=5",
@@ -1210,28 +1238,7 @@
               "published_iso": "2026-12-11T02:22:31Z",
               "summary": "Nvidia to keep ownership of some exported AI chips as lawmakers' criticism continues investingLive",
               "ethics_tags": [],
-              "trend_score": 53
-            }
-          ]
-        },
-        {
-          "key": "startups",
-          "label": "Startups",
-          "count": 1,
-          "folder_items": [
-            {
-              "title": "Kalray stops selling its own AI chips and starts licensing the networking parts",
-              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3JFNlpMdHN5OWV3Mmx3Ums5T1Noa2pTMmNlbnMyWVZjZTdkeFJOekppSHhLTElTRkliRFlGa21uMS1rRjBOUDF1ZWlEaS1XYWEtc3hjTkdqVWk5YzNNRVhFZ1Y0RkcxR2lXSWgtUzJXTUxMSHR0VFhvMzhIcjA2eGNHWWlqVW5ZNUd2NVJUdmdhdG9GVjVfSE5iR1QxVVhZWmdoYzFhc01VT1k?oc=5",
-              "source": "Startup Fortune",
-              "category": "business",
-              "category_label": "Business & Funding",
-              "published_display": "Dec 10, 2026",
-              "published_iso": "2026-12-10T20:53:12Z",
-              "summary": "Kalray stops selling its own AI chips and starts licensing the networking parts Startup Fortune",
-              "ethics_tags": [
-                "Copyright & IP"
-              ],
-              "trend_score": 34
+              "trend_score": 60
             }
           ]
         },
@@ -1250,7 +1257,19 @@
               "published_iso": "2026-12-11T20:23:19Z",
               "summary": "Nvidia to rent AI chips abroad, taking on hardware risk amid US export curbs China Labour Bulletin",
               "ethics_tags": [],
-              "trend_score": 53
+              "trend_score": 60
+            },
+            {
+              "title": "Nvidia will lease its latest AI chips — what is behind this decision",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzRSSzM3RUJLN3R3eEtBUzZNSFF4TXBrYWhmbXBVZGplcXJmYS00NmhnOW1SWnJNVUZXUnUxT1dkb0luVFF3ZDI0SXp5d0gxSEktdVFiQzFYVGlqNmdIYUxTMWFpTVJwcmFqUjduckdKUHo4YjRjdlVDRHRqZnZhdkFaWnY5SXgxOEpSbjFJbzBEQknSAZIBQVVfeXFMTTV2TFJpWlgzR3UtalRMX1NBZ3U1V0g0Ry0yRDFiOExjQXZZMWtjWHg5QzZDUXV4SVZLMUZIcVRYbEdWS05SSENFSlI3d3Faekg3X3pmcXFXOGoxTk96X0FXMVVHOFNSZTY1dERmZjNsVnJJWUtfc3FyRTFoUWRTbENxSExfRmxDdTRybjhkRzV2MEE?oc=5",
+              "source": "Українські Національні Новини (УНН)",
+              "category": "business",
+              "category_label": "Business & Funding",
+              "published_display": "Dec 11, 2026",
+              "published_iso": "2026-12-11T20:20:26Z",
+              "summary": "Nvidia will lease its latest AI chips — what is behind this decision Українські Національні Новини (УНН)",
+              "ethics_tags": [],
+              "trend_score": 60
             },
             {
               "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin",
@@ -1264,19 +1283,7 @@
               "ethics_tags": [
                 "Regulation & Governance"
               ],
-              "trend_score": 53
-            },
-            {
-              "title": "Nvidia to stop selling AI chips to some customers in 'stunning' change",
-              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdmVEFuVHYzUmozcnZXd2F2VlFYcjgyZ19yNTlFWHZpeHc2aV9KdGZuS0xvekFfRDNzQ0NlejlFdDdZQ3RKQjdaeFhYMXg4X2dnVWFoWFZvcXROYm5YeUk1U1JYUTFRVW0xX3JCY1A2NHVVTl9uU01mTU1xSUVTWkVERXUxcWxIZUVxV1Z2WmlWdTFhczhFMU1aVGVNdUYwUS1uSGFoMA?oc=5",
-              "source": "Sky News",
-              "category": "business",
-              "category_label": "Business & Funding",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T11:56:30Z",
-              "summary": "Nvidia to stop selling AI chips to some customers in 'stunning' change Sky News",
-              "ethics_tags": [],
-              "trend_score": 53
+              "trend_score": 60
             }
           ]
         }
@@ -1285,6 +1292,20 @@
     "ethics": {
       "label": "Ethics & Society",
       "items": [
+        {
+          "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZkenRsNG82ZnFLcF91WFFSbk1nQmg4cVZ1eTNKMjM3bU1TaW9HSkJ5S1Q3UnFFOHk0SUhMN2hEdGtZR3JtLXZLVFQyOGFlckhFemZKT2QySjcxYmVOQi1pelhXdmk2MXk4Mks2aE1rUTBRQ1Y5dFZodFpQdnRiWHZYdXdyWHhQZnpOYXFHTmppem9vNmU3ZERnUEhTRGpwUUE?oc=5",
+          "source": "The Decoder",
+          "category": "ethics",
+          "category_label": "Ethics & Society",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T17:18:55Z",
+          "summary": "Britain's AI safety watchdog laid out its first playbook for frontier models The Decoder",
+          "ethics_tags": [
+            "Safety & Alignment"
+          ],
+          "trend_score": 60
+        },
         {
           "title": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ21wR0FWOXVFbE5yZ3plWW1lcVk2MXZPRG9RcmY1REpJdW53dHR6TTE2cGJZWE8xdmFoZWhtclp2ZE56NC1odGl2RTRpYks5OFY5WEFTQkZlRUtzS1AxX09TOTBzTjlQZkZZaHNVY0E0Ui0ySWJwVDVRcHppNnpFRkw0UWxGLU81bFZHbmRscUF4SjVfbzZtSQ?oc=5",
@@ -1311,7 +1332,7 @@
           "ethics_tags": [
             "Safety & Alignment"
           ],
-          "trend_score": 58
+          "trend_score": 60
         },
         {
           "title": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
@@ -1325,7 +1346,7 @@
           "ethics_tags": [
             "Safety & Alignment"
           ],
-          "trend_score": 58
+          "trend_score": 60
         },
         {
           "title": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
@@ -1339,7 +1360,7 @@
           "ethics_tags": [
             "Regulation & Governance"
           ],
-          "trend_score": 24
+          "trend_score": 23
         },
         {
           "title": "White House weighs new industry-backed AI safety group",
@@ -1353,7 +1374,7 @@
           "ethics_tags": [
             "Safety & Alignment"
           ],
-          "trend_score": 58
+          "trend_score": 60
         },
         {
           "title": "California governor orders state to prepare for new AI safety measures",
@@ -1367,7 +1388,21 @@
           "ethics_tags": [
             "Safety & Alignment"
           ],
-          "trend_score": 58
+          "trend_score": 60
+        },
+        {
+          "title": "Virginia governor, legislators propose AI safety rules, emergency powers",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmRMLTExMzFUZzBOMGM2WDdWQXN3YmR3SGE5ek1qLVVOSUR4YTlLNVZTMDJ4Q0xVNFBiTC1GR185NE80NUtTOTluRjRta2lsazFaWVlTOTg0Sk5aTEdRLW5zdGEzRUxUVnVwUmM3eDVFYlBMSFVlNHB2amdGRENfdV9SZVN6dlFpaUp6d204RFE1d3d0dngyM3hwSUkwNWlBckVRNEdIODdHdGNLVnEyelFXZHNOcThROVVXbmZ5bENqRFlrRS1rTWc4Qlh5UzVfV0Zr0gFaQVVfeXFMT0Y2aEFKck1aVnR6dmtzRE84T1FnLXJtTzhTMGFwR3dBSTZMUW9JSE9pM1RvdDVEQ29qZUN4VndOMnNGclZSX1NUb212Q0FvYmJzcnVwV1pCOFJR?oc=5",
+          "source": "MLex",
+          "category": "ethics",
+          "category_label": "Ethics & Society",
+          "published_display": "Dec 11, 2026",
+          "published_iso": "2026-12-11T20:18:03Z",
+          "summary": "Virginia governor, legislators propose AI safety rules, emergency powers MLex",
+          "ethics_tags": [
+            "Safety & Alignment"
+          ],
+          "trend_score": 60
         },
         {
           "title": "What CIOs need to know about AI safety",
@@ -1381,7 +1416,22 @@
           "ethics_tags": [
             "Safety & Alignment"
           ],
-          "trend_score": 58
+          "trend_score": 60
+        },
+        {
+          "title": "California Gov. Newsom lays out new AI safety measures in latest executive order",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc1QtWGN0amFtbXgtWmxxcXkwUEZUZFplSnlYM21xMUkxN2RjaVZScVpZOTRnQUh6amcxV2oyVDhqMGZnZGhSMENEXzFGbDFUUGtpWXdWd09pZDZ2NHhHY09YZUNETUdEa1Z1a1ZyTlE4MHZTRVdGdmtOekRqSzk4RG9PT1lWSVQ0eWdIRWE1T0lZY3J3UjVGSnUyLUtrUE9mbVo1bWJkQ3VjcWZEd1MzQ25qRU1ndUVLV2RlOTdsN3AxZklFRUJobW5NVW9FVkR3a3RUSEU0bEVub3BHbGFj0gFaQVVfeXFMTmMxeDBFQmVQeV9MNWNXTkpEeElDbXdpcG41dlVwWHRXOUNIZDNFQkw4TEljQUJnWTNLRXVaLWJKS1VUN0RkRUdqWE1uZzBsM00wVDJmM2k5UkRB?oc=5",
+          "source": "MLex",
+          "category": "ethics",
+          "category_label": "Ethics & Society",
+          "published_display": "Dec 11, 2026",
+          "published_iso": "2026-12-11T20:01:05Z",
+          "summary": "California Gov. Newsom lays out new AI safety measures in latest executive order MLex",
+          "ethics_tags": [
+            "Safety & Alignment",
+            "Regulation & Governance"
+          ],
+          "trend_score": 60
         },
         {
           "title": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
@@ -1395,7 +1445,7 @@
           "ethics_tags": [
             "Safety & Alignment"
           ],
-          "trend_score": 111
+          "trend_score": 120
         },
         {
           "title": "Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
@@ -1410,7 +1460,7 @@
             "Safety & Alignment",
             "Regulation & Governance"
           ],
-          "trend_score": 58
+          "trend_score": 60
         },
         {
           "title": "Newsom executive order prepares California for tougher AI safety rules",
@@ -1425,7 +1475,7 @@
             "Safety & Alignment",
             "Regulation & Governance"
           ],
-          "trend_score": 58
+          "trend_score": 60
         },
         {
           "title": "Newsom Orders Agencies to Prepare for Proposed AI Safety Rules",
@@ -1439,50 +1489,7 @@
           "ethics_tags": [
             "Safety & Alignment"
           ],
-          "trend_score": 58
-        },
-        {
-          "title": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkcwZ3hSbWJnajk4YVVmNmVydEY1Y00yeWpYSEZUcHV5eHhyNGJPME9XanNabWJUUTd0VkpRSmxxRi12VFN0VGFnMENPMVVINE54cDNFY2ZtbVNWVEJYSzI2RFBOSy1ndTBTYmtDVUxra3daTnlKNU5QRlVxUnZTbWtKcXh5VFU?oc=5",
-          "source": "KCRA",
-          "category": "ethics",
-          "category_label": "Ethics & Society",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T18:01:00Z",
-          "summary": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff KCRA",
-          "ethics_tags": [
-            "Regulation & Governance"
-          ],
-          "trend_score": 24
-        },
-        {
-          "title": "AI safety must start with getting ‘safe adoption’ fundamentals right",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWJjOXJUTVRpUDhEeXYyQTYzcmJSTDJkRmNnbjRudDg3eHkzNVJ1MGVxYjE2VW90bk5lS3NRN2FHYWc4Ni1ITVhrcnk2WjBGenAwNHZvRl92TlFWX0lVNkZORnExV1JaQWxKT3JRcTVIa25Vb05DQUlRRFNiaVFpb3JJS0JLb05yazg3STZUNmY3cFAydjRzWmM2Q2xuUDE0elZvdHQzZEdtYVhybktN?oc=5",
-          "source": "Atlantic Council",
-          "category": "ethics",
-          "category_label": "Ethics & Society",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T15:38:48Z",
-          "summary": "AI safety must start with getting ‘safe adoption’ fundamentals right Atlantic Council",
-          "ethics_tags": [
-            "Safety & Alignment"
-          ],
-          "trend_score": 58
-        },
-        {
-          "title": "AI Privacy & Oversight: Why they are not mutually exclusive",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWViTjBZY3ZYbGdjdEpHclVWYW03SVhwUWhhR2g2Z184Y29qQk11Q2dqQVFmUmp4YlpldWtqTkZpbWttcFVvTHJ5N2Yxc2c1Q3Z0dVJ0SXhzNXB4MU14eWJNZG1JaUhIYXhydVlteDZzRllXR2hUNUl0dVZ4OWFKVE9qa1hZSGszVDh0a2lBcFI?oc=5",
-          "source": "Google DeepMind",
-          "category": "ethics",
-          "category_label": "Ethics & Society",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T14:50:57Z",
-          "summary": "AI Privacy & Oversight: Why they are not mutually exclusive Google DeepMind",
-          "ethics_tags": [
-            "Privacy & Surveillance",
-            "Regulation & Governance"
-          ],
-          "trend_score": 6
+          "trend_score": 60
         }
       ],
       "folder_items": [
@@ -1498,7 +1505,7 @@
           "ethics_tags": [
             "Safety & Alignment"
           ],
-          "trend_score": 111
+          "trend_score": 120
         },
         {
           "title": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles",
@@ -1515,47 +1522,25 @@
           "trend_score": 85
         },
         {
-          "title": "New AI safety law intends to implement outside evaluators at each of California’s large frontier d",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQUpQbFB0dm9YZ1NNQ3V6NnV5UC02V09GV0M2ZTIwMlRFdHpWb3dlSjFYZ0xXcEJBNHJMZkN6WjVUVlpTUlpDS09YbUhRVlcyRGpIR0dqVmIxOU0wRXdwR2ZxM003aG8tT3NMZVpQQVFQeUhWYUJfQktSaTQyNXJ2bnhFdzk4emdTcnBDU3N1MWl3Q09zazBlSllMdWlIeGhoY1hEUGNiMXA0TkJUMkpyTEd2X1FIc0xDTDIzMmMyZ0ViUnhvVmF6MTRmMndoWXdMUmlTU21B?oc=5",
-          "source": "CBS News",
+          "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZkenRsNG82ZnFLcF91WFFSbk1nQmg4cVZ1eTNKMjM3bU1TaW9HSkJ5S1Q3UnFFOHk0SUhMN2hEdGtZR3JtLXZLVFQyOGFlckhFemZKT2QySjcxYmVOQi1pelhXdmk2MXk4Mks2aE1rUTBRQ1Y5dFZodFpQdnRiWHZYdXdyWHhQZnpOYXFHTmppem9vNmU3ZERnUEhTRGpwUUE?oc=5",
+          "source": "The Decoder",
           "category": "ethics",
           "category_label": "Ethics & Society",
-          "published_display": "Dec 11, 2026",
-          "published_iso": "2026-12-11T21:43:00Z",
-          "summary": "New AI safety law intends to implement outside evaluators at each of California’s large frontier d CBS News",
+          "published_display": "Dec 12, 2026",
+          "published_iso": "2026-12-12T17:18:55Z",
+          "summary": "Britain's AI safety watchdog laid out its first playbook for frontier models The Decoder",
           "ethics_tags": [
             "Safety & Alignment"
           ],
-          "trend_score": 58
+          "trend_score": 60
         }
       ],
       "subcategories": [
         {
-          "key": "privacy",
-          "label": "Privacy & Surveillance",
-          "count": 1,
-          "folder_items": [
-            {
-              "title": "AI Privacy & Oversight: Why they are not mutually exclusive",
-              "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWViTjBZY3ZYbGdjdEpHclVWYW03SVhwUWhhR2g2Z184Y29qQk11Q2dqQVFmUmp4YlpldWtqTkZpbWttcFVvTHJ5N2Yxc2c1Q3Z0dVJ0SXhzNXB4MU14eWJNZG1JaUhIYXhydVlteDZzRllXR2hUNUl0dVZ4OWFKVE9qa1hZSGszVDh0a2lBcFI?oc=5",
-              "source": "Google DeepMind",
-              "category": "ethics",
-              "category_label": "Ethics & Society",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T14:50:57Z",
-              "summary": "AI Privacy & Oversight: Why they are not mutually exclusive Google DeepMind",
-              "ethics_tags": [
-                "Privacy & Surveillance",
-                "Regulation & Governance"
-              ],
-              "trend_score": 6
-            }
-          ]
-        },
-        {
           "key": "safety",
           "label": "Safety & Alignment",
-          "count": 11,
+          "count": 13,
           "folder_items": [
             {
               "title": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
@@ -1569,7 +1554,7 @@
               "ethics_tags": [
                 "Safety & Alignment"
               ],
-              "trend_score": 111
+              "trend_score": 120
             },
             {
               "title": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles",
@@ -1586,25 +1571,25 @@
               "trend_score": 85
             },
             {
-              "title": "New AI safety law intends to implement outside evaluators at each of California’s large frontier d",
-              "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQUpQbFB0dm9YZ1NNQ3V6NnV5UC02V09GV0M2ZTIwMlRFdHpWb3dlSjFYZ0xXcEJBNHJMZkN6WjVUVlpTUlpDS09YbUhRVlcyRGpIR0dqVmIxOU0wRXdwR2ZxM003aG8tT3NMZVpQQVFQeUhWYUJfQktSaTQyNXJ2bnhFdzk4emdTcnBDU3N1MWl3Q09zazBlSllMdWlIeGhoY1hEUGNiMXA0TkJUMkpyTEd2X1FIc0xDTDIzMmMyZ0ViUnhvVmF6MTRmMndoWXdMUmlTU21B?oc=5",
-              "source": "CBS News",
+              "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZkenRsNG82ZnFLcF91WFFSbk1nQmg4cVZ1eTNKMjM3bU1TaW9HSkJ5S1Q3UnFFOHk0SUhMN2hEdGtZR3JtLXZLVFQyOGFlckhFemZKT2QySjcxYmVOQi1pelhXdmk2MXk4Mks2aE1rUTBRQ1Y5dFZodFpQdnRiWHZYdXdyWHhQZnpOYXFHTmppem9vNmU3ZERnUEhTRGpwUUE?oc=5",
+              "source": "The Decoder",
               "category": "ethics",
               "category_label": "Ethics & Society",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T21:43:00Z",
-              "summary": "New AI safety law intends to implement outside evaluators at each of California’s large frontier d CBS News",
+              "published_display": "Dec 12, 2026",
+              "published_iso": "2026-12-12T17:18:55Z",
+              "summary": "Britain's AI safety watchdog laid out its first playbook for frontier models The Decoder",
               "ethics_tags": [
                 "Safety & Alignment"
               ],
-              "trend_score": 58
+              "trend_score": 60
             }
           ]
         },
         {
           "key": "governance",
           "label": "Governance & Society",
-          "count": 2,
+          "count": 1,
           "folder_items": [
             {
               "title": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
@@ -1618,21 +1603,7 @@
               "ethics_tags": [
                 "Regulation & Governance"
               ],
-              "trend_score": 24
-            },
-            {
-              "title": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
-              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkcwZ3hSbWJnajk4YVVmNmVydEY1Y00yeWpYSEZUcHV5eHhyNGJPME9XanNabWJUUTd0VkpRSmxxRi12VFN0VGFnMENPMVVINE54cDNFY2ZtbVNWVEJYSzI2RFBOSy1ndTBTYmtDVUxra3daTnlKNU5QRlVxUnZTbWtKcXh5VFU?oc=5",
-              "source": "KCRA",
-              "category": "ethics",
-              "category_label": "Ethics & Society",
-              "published_display": "Dec 11, 2026",
-              "published_iso": "2026-12-11T18:01:00Z",
-              "summary": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff KCRA",
-              "ethics_tags": [
-                "Regulation & Governance"
-              ],
-              "trend_score": 24
+              "trend_score": 23
             }
           ]
         }
@@ -1642,31 +1613,31 @@
   "trending": [
     {
       "term": "safety",
-      "count": 58
+      "count": 60
     },
     {
       "term": "Anthropic",
-      "count": 47
-    },
-    {
-      "term": "OpenAI",
-      "count": 36
+      "count": 46
     },
     {
       "term": "chip",
-      "count": 34
+      "count": 38
+    },
+    {
+      "term": "OpenAI",
+      "count": 32
     },
     {
       "term": "Microsoft",
-      "count": 27
+      "count": 25
     },
     {
       "term": "regulation",
-      "count": 24
+      "count": 23
     },
     {
       "term": "Nvidia",
-      "count": 19
+      "count": 22
     },
     {
       "term": "DeepSeek",
@@ -1678,14 +1649,14 @@
     },
     {
       "term": "agent",
-      "count": 12
-    },
-    {
-      "term": "Google",
-      "count": 6
+      "count": 15
     },
     {
       "term": "GPT",
+      "count": 6
+    },
+    {
+      "term": "Google",
       "count": 5
     },
     {
@@ -1698,16 +1669,16 @@
     }
   ],
   "ai_pulse": {
-    "story_count": 256,
+    "story_count": 264,
     "source_count": 161,
     "topic_count": 14,
-    "ethics_count": 98,
+    "ethics_count": 102,
     "coverage": [
       {
         "term": "safety",
-        "story_count": 58,
-        "source_count": 52,
-        "category_count": 1,
+        "story_count": 60,
+        "source_count": 53,
+        "category_count": 2,
         "strength_percent": 100,
         "top_ethics_theme": "Safety & Alignment",
         "stories": [
@@ -1723,7 +1694,22 @@
             "ethics_tags": [
               "Safety & Alignment"
             ],
-            "trend_score": 168
+            "trend_score": 163
+          },
+          {
+            "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+            "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+            "source": "TechCrunch",
+            "category": "labs",
+            "category_label": "Labs & Industry",
+            "published_display": "Dec 12, 2026",
+            "published_iso": "2026-12-12T18:00:00Z",
+            "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+            "ethics_tags": [
+              "Safety & Alignment",
+              "Regulation & Governance"
+            ],
+            "trend_score": 138
           },
           {
             "title": "Why Anthropic Limited Claude Cryptography for AI Safety",
@@ -1737,8 +1723,66 @@
             "ethics_tags": [
               "Safety & Alignment"
             ],
-            "trend_score": 121
+            "trend_score": 122
+          }
+        ]
+      },
+      {
+        "term": "Anthropic",
+        "story_count": 46,
+        "source_count": 27,
+        "category_count": 4,
+        "strength_percent": 77,
+        "top_ethics_theme": "Safety & Alignment",
+        "stories": [
+          {
+            "title": "Anthropic: The AI Safety Warning Is Getting Harder to Ignore",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPanU1M093TmM0T0NOazB4RU4zM2NlVlRyOS1OV2swZ2pOaXBWdEdxWVg3MnZLenJEUjlZMF9rSXJwT1ctQmhCdjhNcm5sU2I3OTFSOWpScllxVVVZRktwM2RxSk02LW1RbFEwMnFUQ0RrVUI2ZnNaUTVQRFlHVGFsR2o2OXNwSFd0Q0JTSlFiRG90RXUtTlVRLUNtdmVHOVky?oc=5",
+            "source": "Yahoo Finance",
+            "category": "ethics",
+            "category_label": "Ethics & Society",
+            "published_display": "Dec 11, 2026",
+            "published_iso": "2026-12-11T11:10:40Z",
+            "summary": "Anthropic: The AI Safety Warning Is Getting Harder to Ignore Yahoo Finance",
+            "ethics_tags": [
+              "Safety & Alignment"
+            ],
+            "trend_score": 106
           },
+          {
+            "title": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5",
+            "source": "Axios",
+            "category": "labs",
+            "category_label": "Labs & Industry",
+            "published_display": "Dec 9, 2026",
+            "published_iso": "2026-12-09T14:04:32Z",
+            "summary": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models Axios",
+            "ethics_tags": [],
+            "trend_score": 102
+          },
+          {
+            "title": "Anthropic warns that AI research automation risks are becoming harder to assess",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
+            "source": "Security Affairs",
+            "category": "research",
+            "category_label": "Research & Papers",
+            "published_display": "Dec 12, 2026",
+            "published_iso": "2026-12-12T18:37:13Z",
+            "summary": "Anthropic warns that AI research automation risks are becoming harder to assess Security Affairs",
+            "ethics_tags": [],
+            "trend_score": 46
+          }
+        ]
+      },
+      {
+        "term": "chip",
+        "story_count": 38,
+        "source_count": 27,
+        "category_count": 2,
+        "strength_percent": 63,
+        "top_ethics_theme": "Energy & Environment",
+        "stories": [
           {
             "title": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEI5dng2ejhRNEZMVjl5dzFmSXV4RjF4aGhTMUY4SFp1bkVHNHN5OS1Sb3R6M1VtdFZMbmhaeEoyVnNxMUktMTY1MzZGTDNNZzExZF8tc0tUMFp1NC02Zkk2bkxQV0NTM21iZERBckZDanVYanl5TTdqcFJKZDNVek9NX09kOHc?oc=5",
@@ -1751,66 +1795,42 @@
             "ethics_tags": [
               "Safety & Alignment"
             ],
-            "trend_score": 111
-          }
-        ]
-      },
-      {
-        "term": "Anthropic",
-        "story_count": 47,
-        "source_count": 32,
-        "category_count": 4,
-        "strength_percent": 81,
-        "top_ethics_theme": "Safety & Alignment",
-        "stories": [
-          {
-            "title": "'Very Glad to See' New AI Safety Bills, Says Anthropic CEO Dario Amodei. Anthropic Is Up 3%. Here's What It Means for a 65-Year-Old With $150,000 in the Stock",
-            "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRG0ydlNKRHVRMzc1TVR4VU9mcTJ0QnBGWjZTVEtNcHl2YUlTYks1a3pWTDA0OXBLVUt0NzFBallhMElTQzB6T3pFYXZoZ2FuaWE5bW9keFg0TUIxYkI5SGJ4SGRiVlZnZXZQMDhsSVlyV3ZpeGtsYjBrODZ5U3RYQ19INmV6UWl6S0tvek5rQ290Q1AtcXY0eGQ4ZklSY0xMdE50N3ptYUpjUnRidHhKUHBVQVJxY19ib3RhZG1ELXYwejgwZkhYRXg1a28zWElySjJvWmltZTBVUGFYMUtuRnN5TGhNUkJ4R1liYWFRdlZJeW1ORG92RGlSaGxhdHBROWZxdlMwLXplN3lOVHNySC1jQ0JQa2Y5WmgwSFd3?oc=5",
-            "source": "24/7 Wall St.",
-            "category": "ethics",
-            "category_label": "Ethics & Society",
-            "published_display": "Dec 9, 2026",
-            "published_iso": "2026-12-09T16:53:00Z",
-            "summary": "'Very Glad to See' New AI Safety Bills, Says Anthropic CEO Dario Amodei. Anthropic Is Up 3%. Here's What It Means for a 65-Year-Old With $150,000 in the Stock 24/7 Wall St.",
-            "ethics_tags": [
-              "Safety & Alignment"
-            ],
-            "trend_score": 105
+            "trend_score": 120
           },
           {
-            "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-            "source": "Reuters",
-            "category": "labs",
-            "category_label": "Labs & Industry",
+            "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin",
+            "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
+            "source": "Tom's Hardware",
+            "category": "business",
+            "category_label": "Business & Funding",
             "published_display": "Dec 11, 2026",
-            "published_iso": "2026-12-11T21:45:07Z",
-            "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters",
-            "ethics_tags": [],
-            "trend_score": 88
+            "published_iso": "2026-12-11T17:49:54Z",
+            "summary": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting…",
+            "ethics_tags": [
+              "Regulation & Governance"
+            ],
+            "trend_score": 60
           },
           {
-            "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
-            "link": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html",
-            "source": "Web",
-            "category": "community",
-            "category_label": "Community & Discussion",
-            "published_display": "Dec 12, 2026",
-            "published_iso": "2026-12-12T05:27:03Z",
-            "summary": "2 points, 1 comments on Hacker News.",
-            "ethics_tags": [
-              "Energy & Environment"
-            ],
-            "trend_score": 52
+            "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
+            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5",
+            "source": "Investor's Business Daily",
+            "category": "business",
+            "category_label": "Business & Funding",
+            "published_display": "Dec 11, 2026",
+            "published_iso": "2026-12-11T21:30:00Z",
+            "summary": "Nvidia Makes Changes To Block China's Access To Its AI Chips Investor's Business Daily",
+            "ethics_tags": [],
+            "trend_score": 60
           }
         ]
       },
       {
         "term": "OpenAI",
-        "story_count": 36,
-        "source_count": 22,
-        "category_count": 4,
-        "strength_percent": 62,
+        "story_count": 32,
+        "source_count": 16,
+        "category_count": 3,
+        "strength_percent": 53,
         "top_ethics_theme": "Safety & Alignment",
         "stories": [
           {
@@ -1826,76 +1846,28 @@
             "trend_score": 94
           },
           {
-            "title": "Musk Says He Started OpenAI Because “Google Had Almost All of the AI Research Talent.” Here’s Where Alphabet Stands Now",
-            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZGw5My0wMHVGbWVYV1g5QjZrbE5NSWRsbFJJX0h5OHNVUVdZenh1elFlVmQ1UUpCekMzTTRkb2dkeWZsTVV0LVRDQlBxbFhBVUdLQzItZnk1d1FNNWFWRzhRVEJqel8xTkVna2hUWFNOTFZNOFpwOU1UeTdaaXdZajZfX3lWTkZHM3M1al8xNXY3YnNLazhKVjhwWTR3cjBWTERZSUxCQU9taVV3bDg0VTB4bGI2Y1dGeWNmbWtNUHBzODFrM1lyRnpsQkJEOEpfcVZ6cGk4VWVPLTZ4ek5sSmRraDYyUTBldDRKUGR5UTZ4Vk5lZllEcXc5SVFEdGw1N05yaW5sRHBjajRiZThv?oc=5",
-            "source": "TIKR.com",
+            "title": "Meta's Muse Ember 1.1 Matches OpenAI's GPT-6.1 Sol on the DualEntry Accounting AI Benchmark for 64 Cents a Run",
+            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVZyTjUxTzZWRmhYQTVldmNCdUdmeDBlaFpBQmhGTTdmYVdrbGV1UnhyUFo1S1hxNDZ6aVprY0VUdFNPMzNtUmxEWVNLUFI1aVkxX0I3S2d1RVY0ZW5ocTA4MjEzZXJ5N3o1eXBkN2sycUFtTk1pY2YyY0lRbWlrbjRXWGRycUo1Q2NpWQ?oc=5",
+            "source": "Yahoo Finance",
             "category": "research",
             "category_label": "Research & Papers",
-            "published_display": "Dec 9, 2026",
-            "published_iso": "2026-12-09T15:51:11Z",
-            "summary": "Musk Says He Started OpenAI Because “Google Had Almost All of the AI Research Talent.” Here’s Where Alphabet Stands Now TIKR.com",
+            "published_display": "Dec 10, 2026",
+            "published_iso": "2026-12-10T18:35:00Z",
+            "summary": "Meta's Muse Ember 1.1 Matches OpenAI's GPT-6.1 Sol on the DualEntry Accounting AI Benchmark for 64 Cents a Run Yahoo Finance",
             "ethics_tags": [],
-            "trend_score": 42
+            "trend_score": 38
           },
           {
-            "title": "OpenAI is looking to IPO in early 2027",
-            "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-            "source": "Web",
-            "category": "community",
-            "category_label": "Community & Discussion",
+            "title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5",
+            "source": "Scientific American",
+            "category": "labs",
+            "category_label": "Labs & Industry",
             "published_display": "Dec 11, 2026",
-            "published_iso": "2026-12-11T22:14:12Z",
-            "summary": "11 points, 0 comments on Hacker News.",
+            "published_iso": "2026-12-11T17:30:00Z",
+            "summary": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term Scientific American",
             "ethics_tags": [],
-            "trend_score": 36
-          }
-        ]
-      },
-      {
-        "term": "chip",
-        "story_count": 34,
-        "source_count": 23,
-        "category_count": 2,
-        "strength_percent": 59,
-        "top_ethics_theme": "Energy & Environment",
-        "stories": [
-          {
-            "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin",
-            "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
-            "source": "Tom's Hardware",
-            "category": "business",
-            "category_label": "Business & Funding",
-            "published_display": "Dec 11, 2026",
-            "published_iso": "2026-12-11T17:49:54Z",
-            "summary": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting…",
-            "ethics_tags": [
-              "Regulation & Governance"
-            ],
-            "trend_score": 53
-          },
-          {
-            "title": "Nvidia to rent AI chips abroad, taking on hardware risk amid US export curbs",
-            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1Zhb0NJSWtJUG0xQ2pmYU9KZnhxaGV6OFYtQjFyR0kzUEhpSjF2X2Ffb3RVMml2eXdfUHlIQ2xaTnpFcDF2RXEwengzYTk2T2tSSl9BQlpKRzFod0wwOG5hd2FNMlFJZFRnWi0yZHNpaFR1S0RFZWhBYXRBUHVULVJiNFFubU5SRkp4N1g3LVZWajRMaU9jQ2N0Q0Ridw?oc=5",
-            "source": "China Labour Bulletin",
-            "category": "business",
-            "category_label": "Business & Funding",
-            "published_display": "Dec 11, 2026",
-            "published_iso": "2026-12-11T20:23:19Z",
-            "summary": "Nvidia to rent AI chips abroad, taking on hardware risk amid US export curbs China Labour Bulletin",
-            "ethics_tags": [],
-            "trend_score": 53
-          },
-          {
-            "title": "Nvidia to stop selling AI chips to some customers in 'stunning' change",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWdmVEFuVHYzUmozcnZXd2F2VlFYcjgyZ19yNTlFWHZpeHc2aV9KdGZuS0xvekFfRDNzQ0NlejlFdDdZQ3RKQjdaeFhYMXg4X2dnVWFoWFZvcXROYm5YeUk1U1JYUTFRVW0xX3JCY1A2NHVVTl9uU01mTU1xSUVTWkVERXUxcWxIZUVxV1Z2WmlWdTFhczhFMU1aVGVNdUYwUS1uSGFoMA?oc=5",
-            "source": "Sky News",
-            "category": "business",
-            "category_label": "Business & Funding",
-            "published_display": "Dec 11, 2026",
-            "published_iso": "2026-12-11T11:56:30Z",
-            "summary": "Nvidia to stop selling AI chips to some customers in 'stunning' change Sky News",
-            "ethics_tags": [],
-            "trend_score": 53
+            "trend_score": 78
           }
         ]
       }
@@ -1904,7 +1876,7 @@
   "ethics_themes": [
     {
       "theme": "Safety & Alignment",
-      "count": 63,
+      "count": 66,
       "slug": "safety-alignment"
     },
     {
@@ -1914,7 +1886,7 @@
     },
     {
       "theme": "Energy & Environment",
-      "count": 5,
+      "count": 6,
       "slug": "energy-environment"
     },
     {
@@ -1923,14 +1895,19 @@
       "slug": "copyright-ip"
     },
     {
-      "theme": "Transparency & Accountability",
-      "count": 2,
-      "slug": "transparency-accountability"
-    },
-    {
       "theme": "Labor & Jobs",
       "count": 2,
       "slug": "labor-jobs"
+    },
+    {
+      "theme": "Transparency & Accountability",
+      "count": 1,
+      "slug": "transparency-accountability"
+    },
+    {
+      "theme": "Bias & Fairness",
+      "count": 1,
+      "slug": "bias-fairness"
     },
     {
       "theme": "Privacy & Surveillance",
@@ -1940,18 +1917,89 @@
   ],
   "ethics_watch": [
     {
-      "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html",
+      "title": "A small business view on AI regulation – open letter",
+      "link": "https://andrewjneumann.com/thinking/open-letter-ai/",
       "source": "Web",
       "category": "community",
       "category_label": "Community & Discussion",
       "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T05:27:03Z",
-      "summary": "2 points, 1 comments on Hacker News.",
+      "published_iso": "2026-12-12T19:10:12Z",
+      "summary": "2 points, 0 comments on Hacker News.",
+      "ethics_tags": [
+        "Regulation & Governance"
+      ],
+      "trend_score": 23
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "category": "labs",
+      "category_label": "Labs & Industry",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T18:00:00Z",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "ethics_tags": [
+        "Safety & Alignment",
+        "Regulation & Governance"
+      ],
+      "trend_score": 138
+    },
+    {
+      "title": "Competition Finding Universal Jailbreak Backdoors in Aligned LLMs",
+      "link": "https://arxiv.org/abs/2404.14461",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:50:36Z",
+      "summary": "2 points, 0 comments on Hacker News.",
+      "ethics_tags": [
+        "Safety & Alignment"
+      ],
+      "trend_score": 0
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "category": "labs",
+      "category_label": "Labs & Industry",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:24:57Z",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single…",
       "ethics_tags": [
         "Energy & Environment"
       ],
-      "trend_score": 52
+      "trend_score": 37
+    },
+    {
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZkenRsNG82ZnFLcF91WFFSbk1nQmg4cVZ1eTNKMjM3bU1TaW9HSkJ5S1Q3UnFFOHk0SUhMN2hEdGtZR3JtLXZLVFQyOGFlckhFemZKT2QySjcxYmVOQi1pelhXdmk2MXk4Mks2aE1rUTBRQ1Y5dFZodFpQdnRiWHZYdXdyWHhQZnpOYXFHTmppem9vNmU3ZERnUEhTRGpwUUE?oc=5",
+      "source": "The Decoder",
+      "category": "ethics",
+      "category_label": "Ethics & Society",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:18:55Z",
+      "summary": "Britain's AI safety watchdog laid out its first playbook for frontier models The Decoder",
+      "ethics_tags": [
+        "Safety & Alignment"
+      ],
+      "trend_score": 60
+    },
+    {
+      "title": "Helpful, Honest, and Harmless Robots",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96UDFGVngxQ2pGRnRoQWdOZEpfTGNlZmJrYnNNRjYwVy1ROTVCNGxlRFFacG1zUVRoaFppT29vSjlUenpKRkVOb0xRZWVOTEwydU9sbFBKeUZvZzh3?oc=5",
+      "source": "Anthropic Alignment Science Blog",
+      "category": "labs",
+      "category_label": "Labs & Industry",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T05:43:47Z",
+      "summary": "Helpful, Honest, and Harmless Robots Anthropic Alignment Science Blog",
+      "ethics_tags": [
+        "Safety & Alignment"
+      ],
+      "trend_score": 46
     },
     {
       "title": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles",
@@ -1979,7 +2027,7 @@
       "ethics_tags": [
         "Safety & Alignment"
       ],
-      "trend_score": 58
+      "trend_score": 60
     },
     {
       "title": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
@@ -1993,7 +2041,7 @@
       "ethics_tags": [
         "Safety & Alignment"
       ],
-      "trend_score": 58
+      "trend_score": 60
     },
     {
       "title": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
@@ -2007,21 +2055,7 @@
       "ethics_tags": [
         "Regulation & Governance"
       ],
-      "trend_score": 24
-    },
-    {
-      "title": "Show HN: I audited 100 top domains' robots.txt and /llms.txt (CSV, script)",
-      "link": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
-      "source": "Web",
-      "category": "community",
-      "category_label": "Community & Discussion",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T20:50:40Z",
-      "summary": "1 points, 0 comments on Hacker News.",
-      "ethics_tags": [
-        "Transparency & Accountability"
-      ],
-      "trend_score": 0
+      "trend_score": 23
     },
     {
       "title": "White House weighs new industry-backed AI safety group",
@@ -2035,7 +2069,7 @@
       "ethics_tags": [
         "Safety & Alignment"
       ],
-      "trend_score": 58
+      "trend_score": 60
     },
     {
       "title": "California governor orders state to prepare for new AI safety measures",
@@ -2049,7 +2083,21 @@
       "ethics_tags": [
         "Safety & Alignment"
       ],
-      "trend_score": 58
+      "trend_score": 60
+    },
+    {
+      "title": "Virginia governor, legislators propose AI safety rules, emergency powers",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmRMLTExMzFUZzBOMGM2WDdWQXN3YmR3SGE5ek1qLVVOSUR4YTlLNVZTMDJ4Q0xVNFBiTC1GR185NE80NUtTOTluRjRta2lsazFaWVlTOTg0Sk5aTEdRLW5zdGEzRUxUVnVwUmM3eDVFYlBMSFVlNHB2amdGRENfdV9SZVN6dlFpaUp6d204RFE1d3d0dngyM3hwSUkwNWlBckVRNEdIODdHdGNLVnEyelFXZHNOcThROVVXbmZ5bENqRFlrRS1rTWc4Qlh5UzVfV0Zr0gFaQVVfeXFMT0Y2aEFKck1aVnR6dmtzRE84T1FnLXJtTzhTMGFwR3dBSTZMUW9JSE9pM1RvdDVEQ29qZUN4VndOMnNGclZSX1NUb212Q0FvYmJzcnVwV1pCOFJR?oc=5",
+      "source": "MLex",
+      "category": "ethics",
+      "category_label": "Ethics & Society",
+      "published_display": "Dec 11, 2026",
+      "published_iso": "2026-12-11T20:18:03Z",
+      "summary": "Virginia governor, legislators propose AI safety rules, emergency powers MLex",
+      "ethics_tags": [
+        "Safety & Alignment"
+      ],
+      "trend_score": 60
     },
     {
       "title": "What CIOs need to know about AI safety",
@@ -2063,7 +2111,22 @@
       "ethics_tags": [
         "Safety & Alignment"
       ],
-      "trend_score": 58
+      "trend_score": 60
+    },
+    {
+      "title": "California Gov. Newsom lays out new AI safety measures in latest executive order",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc1QtWGN0amFtbXgtWmxxcXkwUEZUZFplSnlYM21xMUkxN2RjaVZScVpZOTRnQUh6amcxV2oyVDhqMGZnZGhSMENEXzFGbDFUUGtpWXdWd09pZDZ2NHhHY09YZUNETUdEa1Z1a1ZyTlE4MHZTRVdGdmtOekRqSzk4RG9PT1lWSVQ0eWdIRWE1T0lZY3J3UjVGSnUyLUtrUE9mbVo1bWJkQ3VjcWZEd1MzQ25qRU1ndUVLV2RlOTdsN3AxZklFRUJobW5NVW9FVkR3a3RUSEU0bEVub3BHbGFj0gFaQVVfeXFMTmMxeDBFQmVQeV9MNWNXTkpEeElDbXdpcG41dlVwWHRXOUNIZDNFQkw4TEljQUJnWTNLRXVaLWJKS1VUN0RkRUdqWE1uZzBsM00wVDJmM2k5UkRB?oc=5",
+      "source": "MLex",
+      "category": "ethics",
+      "category_label": "Ethics & Society",
+      "published_display": "Dec 11, 2026",
+      "published_iso": "2026-12-11T20:01:05Z",
+      "summary": "California Gov. Newsom lays out new AI safety measures in latest executive order MLex",
+      "ethics_tags": [
+        "Safety & Alignment",
+        "Regulation & Governance"
+      ],
+      "trend_score": 60
     },
     {
       "title": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow",
@@ -2077,397 +2140,308 @@
       "ethics_tags": [
         "Safety & Alignment"
       ],
-      "trend_score": 111
-    },
-    {
-      "title": "Jeffries vows aggressive action on AI safety in first 100 days of next Congress",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vNldURHpyeG92aWlCUFNUOUJsYy1JeXlWbm5PalpjaVF5WlY4VjZJQnBEbTdrYXYxaTh1SG9QdHRmbXRWRFJjdHBKSmRMZFQxaHUzVHh6Z2VUU2pFTlhYbE10UVF2cFczUnFxOVo2WWdoMXBkcXfSAXtBVV95cUxPdTBhcHV5MmhFTjRjdWU0Nzg0WXNDdWh5RnFaWWhLbDB4X2c1X2hYc2VBWmxRTGZVQ1JvUHp4bXQySDkyeTczNWpNZnEyVVc3cWdLS0p2b1BvX3VtOUU3bkF5bE11S2t3QUJZMDR2ay16SWFsbnYwVGJOQnc?oc=5",
-      "source": "The Hill",
-      "category": "ethics",
-      "category_label": "Ethics & Society",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T19:27:00Z",
-      "summary": "Jeffries vows aggressive action on AI safety in first 100 days of next Congress The Hill",
-      "ethics_tags": [
-        "Safety & Alignment",
-        "Regulation & Governance"
-      ],
-      "trend_score": 58
-    },
-    {
-      "title": "Newsom executive order prepares California for tougher AI safety rules",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmo1OGNqb3Y1QUxwRDJPX1RqdzN5LVozbHZoMi1aZ0RzZHFwV2RDaWdJQXE5WDEzMmFoR0hfcXJRU2htWjA0Vl9IeEJwc2xxemdCYk9ORmN2SVZza0ttWjBFUVhpWHlaTk1wTEg0ZzVxa2ZZT1RncXdYenZzeFJmaXE2cTJfNlhYc2Q1dVI4Q1E5Qll3SHd3UHZn?oc=5",
-      "source": "StateScoop",
-      "category": "ethics",
-      "category_label": "Ethics & Society",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T19:16:09Z",
-      "summary": "Newsom executive order prepares California for tougher AI safety rules StateScoop",
-      "ethics_tags": [
-        "Safety & Alignment",
-        "Regulation & Governance"
-      ],
-      "trend_score": 58
-    },
-    {
-      "title": "Newsom Orders Agencies to Prepare for Proposed AI Safety Rules",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWk5sSGkzNmVCU3d5QVgtblhMYnI2MFdJZHJRQVpwTEJ5T2RrVDlvb1RZTzlaM08yNGxaN1MweUo5VDd2YmNxSTNUV3haUmZoSmxFYmtwRVJUMktTc19ZcmprbmNCdGxFbHNVYkFZazR0el9pMGpCSm5kVGlKRm5YTDktNHV0cjR1Y3BUc252RjQ1QjFTZHcyMjBEazJVNHU0?oc=5",
-      "source": "Bloomberg Law News",
-      "category": "ethics",
-      "category_label": "Ethics & Society",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T18:04:00Z",
-      "summary": "Newsom Orders Agencies to Prepare for Proposed AI Safety Rules Bloomberg Law News",
-      "ethics_tags": [
-        "Safety & Alignment"
-      ],
-      "trend_score": 58
-    },
-    {
-      "title": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkcwZ3hSbWJnajk4YVVmNmVydEY1Y00yeWpYSEZUcHV5eHhyNGJPME9XanNabWJUUTd0VkpRSmxxRi12VFN0VGFnMENPMVVINE54cDNFY2ZtbVNWVEJYSzI2RFBOSy1ndTBTYmtDVUxra3daTnlKNU5QRlVxUnZTbWtKcXh5VFU?oc=5",
-      "source": "KCRA",
-      "category": "ethics",
-      "category_label": "Ethics & Society",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T18:01:00Z",
-      "summary": "Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff KCRA",
-      "ethics_tags": [
-        "Regulation & Governance"
-      ],
-      "trend_score": 24
-    },
-    {
-      "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin",
-      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
-      "source": "Tom's Hardware",
-      "category": "business",
-      "category_label": "Business & Funding",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T17:49:54Z",
-      "summary": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting…",
-      "ethics_tags": [
-        "Regulation & Governance"
-      ],
-      "trend_score": 53
-    },
-    {
-      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5",
-      "source": "Reuters",
-      "category": "labs",
-      "category_label": "Labs & Industry",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T17:20:49Z",
-      "summary": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders Reuters",
-      "ethics_tags": [
-        "Safety & Alignment"
-      ],
-      "trend_score": 47
+      "trend_score": 120
     }
   ],
   "latest": [
     {
-      "title": "Nscale Pauses Construction of a Major Data Center for Anthropic",
-      "link": "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html",
-      "source": "Web",
-      "category": "community",
-      "category_label": "Community & Discussion",
-      "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T05:27:03Z",
-      "summary": "2 points, 1 comments on Hacker News.",
-      "ethics_tags": [
-        "Energy & Environment"
-      ],
-      "trend_score": 52
-    },
-    {
-      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-      "source": "WSJ",
+      "title": "50 Providers Sell One DeepSeek Model at a 17x Price Spread",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekJmSmY2SlNfR2V5akJ1ZktMMVgzX0Z5X19pWW9aa1BORU16aTV1cnhZS3RWVF95VjlhYUNLZzB3V3A1Nm1SbWlWQ09FLWE3anJ5STE5RnZsOXFsVDU0UjMyQ1lrSElXZk0wS0FvRjNPU3lRckkxZ0FMTC1IOW9adDlVMHF2MHNqX05FVjZ4WQ?oc=5",
+      "source": "FourWeekMBA",
       "category": "labs",
       "category_label": "Labs & Industry",
       "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T05:00:56Z",
-      "summary": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models WSJ",
+      "published_iso": "2026-12-12T21:39:21Z",
+      "summary": "50 Providers Sell One DeepSeek Model at a 17x Price Spread FourWeekMBA",
       "ethics_tags": [],
-      "trend_score": 83
+      "trend_score": 17
     },
     {
-      "title": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZXhvTG51amJFS3RYNGdlOFByOEN1MGJnOTBKVjdmSno4N0tjS2ltemxGdUZCRFZTcHFqa1JPU28za05DOU5yTTNIRUIyTEJWbElpMHlJT3VyUHpneUlFMUNiVVZxUzFuTmhyaDc4a253MDVpTWozQ1EtcnpVcGhvc3ZQTUx4MlJQTlVfNjdseXhibXRPRGJpb1YydUdFVUZYNEd4bTExaFVsSHhoSkFMQXUzOXpZT0hXRzdCR3dlYnNvUzZJSjAyZGtoa21ha0Z1QkdYdHltTEhoYnM0VXozc0U0Q0VubG53eE1qNlMxcUNCS0xxTjN0QlpuS0ZzbDVRTWRPaFU0XzFaSWloVjk4Vw?oc=5",
-      "source": "CleanTechnica",
-      "category": "research",
-      "category_label": "Research & Papers",
-      "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T04:51:57Z",
-      "summary": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy CleanTechnica",
-      "ethics_tags": [],
-      "trend_score": 0
-    },
-    {
-      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
       "source": "Web",
       "category": "community",
       "category_label": "Community & Discussion",
       "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T03:23:44Z",
-      "summary": "1 points, 0 comments on Hacker News.",
+      "published_iso": "2026-12-12T21:18:38Z",
+      "summary": "2 points, 0 comments on Hacker News.",
       "ethics_tags": [],
-      "trend_score": 0
+      "trend_score": 15
     },
     {
-      "title": "OpenAI sets up first mainland China subsidiary",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
-      "source": "Reuters",
-      "category": "labs",
-      "category_label": "Labs & Industry",
-      "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T03:13:23Z",
-      "summary": "OpenAI sets up first mainland China subsidiary Reuters",
-      "ethics_tags": [],
-      "trend_score": 36
-    },
-    {
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "link": "https://eraofai.org/",
+      "title": "Ask HN: What's Going on with ChatGPT MCP, Plugins, Apps, etc.?",
+      "link": "https://news.ycombinator.com/item?id=50869595",
       "source": "Web",
       "category": "community",
       "category_label": "Community & Discussion",
       "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T01:34:36Z",
-      "summary": "33 points, 12 comments on Hacker News.",
+      "published_iso": "2026-12-12T21:06:02Z",
+      "summary": "3 points, 0 comments on Hacker News.",
       "ethics_tags": [],
       "trend_score": 0
     },
     {
-      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
-      "link": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "title": "Paintings, Creative Destruction and Generative AI",
+      "link": "https://www.datagubbe.se/aisludge/",
       "source": "Web",
       "category": "community",
       "category_label": "Community & Discussion",
       "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T01:27:55Z",
-      "summary": "9 points, 1 comments on Hacker News.",
+      "published_iso": "2026-12-12T20:55:17Z",
+      "summary": "4 points, 0 comments on Hacker News.",
       "ethics_tags": [],
-      "trend_score": 12
+      "trend_score": 0
     },
     {
-      "title": "Kazakhstan’s Health AI Research Grows, but Clinical Testing Remains Rare",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUQ3R1M0UjJmZVM3NnNYcGptVTRKUFdXQXQxel9GY25sbWlrUFZVUEt1c3FjbEx4VmZfSDhTZDFwSUwtRjczY2JpU2Npdl9FMlAxbjAzbWNwZWIzSXJheUNmUXNKVm0tdUoyOU9FVEVjQkI4M2RyN1E4ZkVfNDdNQzhuT1FTVDlPWF9xa0RGNEZTemM0bTBUVC1KWQ?oc=5",
+      "title": "Anorak: A Gitea fork where AI agents work right inside your Git repos",
+      "link": "https://anorak.sh",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T19:33:20Z",
+      "summary": "3 points, 0 comments on Hacker News.",
+      "ethics_tags": [],
+      "trend_score": 15
+    },
+    {
+      "title": "Study Finds Similar Collapse Patterns Across Three Language Model Families",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUEzbGptVEloMHdrSklZMHN2NEdyandERmdvWDJVVm9VWm0xN2RCMTlYSEc5Y1FuV2I0UkNoTXN0TWZZZVBuaExmS3MxdjZOdXhDbnhYT1AtTjdMNGZNWjdzN3VQY00zX0NJWk83aURlUEgtMG9xYmNENWtYUzY0dzZTQXV2Y3FaM1JwN0gydXhNN21OTkNwY3F1VmloVGVk?oc=5",
       "source": "Bioengineer.org",
       "category": "research",
       "category_label": "Research & Papers",
       "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T00:18:41Z",
-      "summary": "Kazakhstan’s Health AI Research Grows, but Clinical Testing Remains Rare Bioengineer.org",
+      "published_iso": "2026-12-12T19:18:42Z",
+      "summary": "Study Finds Similar Collapse Patterns Across Three Language Model Families Bioengineer.org",
       "ethics_tags": [],
       "trend_score": 0
     },
     {
-      "title": "OpenAI misses revenue targets as new AI model disappoints - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFZaVlVLdUpSQzAxb01YSVlhekE3aEJudmVxVlIzVjRXMGVyRDhSZFBESW5Ia1p6NVNUZVFqeDE3Y1RNMXQ0Zm1vcVcwbzJFckpWQWdZMWphSnBxR3Y3ekhhN0NWS053eThTVW9Ta1E5ZFdJc3E3YXo5TmZPNl9yWGdQZ0xaU24zX19mUU9VTHZwRlU3Z2FFeEJ5VWRkcEVqVDRfeEZMUkRxY05GOFJlSGNVT0w?oc=5",
-      "source": "Investing.com",
-      "category": "research",
-      "category_label": "Research & Papers",
-      "published_display": "Dec 12, 2026",
-      "published_iso": "2026-12-12T00:05:29Z",
-      "summary": "OpenAI misses revenue targets as new AI model disappoints - WSJ Investing.com",
-      "ethics_tags": [],
-      "trend_score": 36
-    },
-    {
-      "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
-      "source": "WSJ",
-      "category": "labs",
-      "category_label": "Labs & Industry",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T23:30:00Z",
-      "summary": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches WSJ",
-      "ethics_tags": [],
-      "trend_score": 36
-    },
-    {
-      "title": "Sovereign EU LLM gateway that even lawyers, doctors and priests can use",
-      "link": "https://www.noirdoc.de/en/",
-      "source": "Web",
-      "category": "community",
-      "category_label": "Community & Discussion",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T22:46:00Z",
-      "summary": "1 points, 0 comments on Hacker News.",
-      "ethics_tags": [],
-      "trend_score": 0
-    },
-    {
-      "title": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ21wR0FWOXVFbE5yZ3plWW1lcVk2MXZPRG9RcmY1REpJdW53dHR6TTE2cGJZWE8xdmFoZWhtclp2ZE56NC1odGl2RTRpYks5OFY5WEFTQkZlRUtzS1AxX09TOTBzTjlQZkZZaHNVY0E0Ui0ySWJwVDVRcHppNnpFRkw0UWxGLU81bFZHbmRscUF4SjVfbzZtSQ?oc=5",
-      "source": "BankInfoSecurity",
-      "category": "ethics",
-      "category_label": "Ethics & Society",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T22:43:58Z",
-      "summary": "ISMG Editors: Microsoft's AI Safety Rules Face Hurdles BankInfoSecurity",
-      "ethics_tags": [
-        "Safety & Alignment"
-      ],
-      "trend_score": 85
-    },
-    {
-      "title": "OpenAI is looking to IPO in early 2027",
-      "link": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-      "source": "Web",
-      "category": "community",
-      "category_label": "Community & Discussion",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T22:14:12Z",
-      "summary": "11 points, 0 comments on Hacker News.",
-      "ethics_tags": [],
-      "trend_score": 36
-    },
-    {
-      "title": "Amodei Won't Pause AI, DeepSeek Is 30x Cheaper, and Claude Found a Dwarf Planet in Five Hours",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Jc2dvc3R4Rk1TVGhra3BlNEozUjZMR0hZQm1ZT05PZ21GSWd0eV9YbHdSeE90WW9IUFhVSmswbG1wMXhBVUlBZFA0MTVVdDdNeUhvNF9XUXloRlU?oc=5",
-      "source": "BigGo Finance",
-      "category": "labs",
-      "category_label": "Labs & Industry",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T22:08:00Z",
-      "summary": "Amodei Won't Pause AI, DeepSeek Is 30x Cheaper, and Claude Found a Dwarf Planet in Five Hours BigGo Finance",
-      "ethics_tags": [],
-      "trend_score": 33
-    },
-    {
-      "title": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5",
-      "source": "Business Insider",
-      "category": "labs",
-      "category_label": "Labs & Industry",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T22:01:00Z",
-      "summary": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut Business Insider",
-      "ethics_tags": [],
-      "trend_score": 83
-    },
-    {
-      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
-      "source": "Reuters",
-      "category": "labs",
-      "category_label": "Labs & Industry",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T21:45:07Z",
-      "summary": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters",
-      "ethics_tags": [],
-      "trend_score": 88
-    },
-    {
-      "title": "New AI safety law intends to implement outside evaluators at each of California’s large frontier d",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQUpQbFB0dm9YZ1NNQ3V6NnV5UC02V09GV0M2ZTIwMlRFdHpWb3dlSjFYZ0xXcEJBNHJMZkN6WjVUVlpTUlpDS09YbUhRVlcyRGpIR0dqVmIxOU0wRXdwR2ZxM003aG8tT3NMZVpQQVFQeUhWYUJfQktSaTQyNXJ2bnhFdzk4emdTcnBDU3N1MWl3Q09zazBlSllMdWlIeGhoY1hEUGNiMXA0TkJUMkpyTEd2X1FIc0xDTDIzMmMyZ0ViUnhvVmF6MTRmMndoWXdMUmlTU21B?oc=5",
-      "source": "CBS News",
-      "category": "ethics",
-      "category_label": "Ethics & Society",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T21:43:00Z",
-      "summary": "New AI safety law intends to implement outside evaluators at each of California’s large frontier d CBS News",
-      "ethics_tags": [
-        "Safety & Alignment"
-      ],
-      "trend_score": 58
-    },
-    {
-      "title": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdW9TdnJtdnlkdk9tc05LRkhDaXJHelJpdF9CNldjdmhaaWd1NlRjRkJEV3FRMTJJYnVvelNUcFhidzVrSWRuNVVGMl9wUU5Lbmk2cWFkdjZyQ2RVSDF3cVhMTGFjQWxXaUN4VnVMOE56M3lqdEpMeHRGMmlETWkxMmxOR3NEbGdFTkdveVBqaXZ3anR1MERiZzR0TXRwZ2lwelA5R2tHamlKcW5ocjRNNmdCSzFDaEJXbTNzc1Vn?oc=5",
-      "source": "Yahoo Finance",
-      "category": "ethics",
-      "category_label": "Ethics & Society",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T21:25:55Z",
-      "summary": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG Yahoo Finance",
-      "ethics_tags": [
-        "Safety & Alignment"
-      ],
-      "trend_score": 58
-    },
-    {
-      "title": "OpenAI has unveiled a new AI model, Astra, designed for professional tasks",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT0JTem44d1MzY2xVZjFZczhvQ1RxWFZfUmxlVFMxdWkzNFVCZzVVaWlHNFhHQTBoLVIzSExrbmhjWEwyaFZKRTNZUmY3bE0tU1hWZzVlbkwyY2QtdXZMNWNIa2d3cC0xR282dzFZQ0JreUFZT0lYTl9LUmE0eVlZcXVvdFlrQ0RyR3hQYnNTaS02QTBSdWoyclRKT0taTmlLcUZMMFhDNA?oc=5",
-      "source": "Oninvest",
-      "category": "research",
-      "category_label": "Research & Papers",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T21:19:08Z",
-      "summary": "OpenAI has unveiled a new AI model, Astra, designed for professional tasks Oninvest",
-      "ethics_tags": [],
-      "trend_score": 36
-    },
-    {
-      "title": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01VEFsVThfYVBERk1vVlFoUE9tZHVJeklwMlVyUkVremJfN2VmN3g5Y3pfdkdwQk1KWm1aWmlQZkNzMlJrYXF0YmJ1Njd5WUp6T2ktVDVOcVEzRTVQRHZTZ2xJQWx6Sng5QU9oSWhlbmFWUGF2LXc?oc=5",
-      "source": "Galaxy",
-      "category": "ethics",
-      "category_label": "Ethics & Society",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T21:14:51Z",
-      "summary": "Know Your Clanker? The Emerging Contours of U.S. AI Regulation Galaxy",
-      "ethics_tags": [
-        "Regulation & Governance"
-      ],
-      "trend_score": 24
-    },
-    {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
       "source": "The Verge",
       "category": "labs",
       "category_label": "Labs & Industry",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T21:05:42Z",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and…",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T19:13:34Z",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable…",
       "ethics_tags": [],
-      "trend_score": 41
+      "trend_score": 15
     },
     {
-      "title": "Show HN: I audited 100 top domains' robots.txt and /llms.txt (CSV, script)",
-      "link": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
+      "title": "A small business view on AI regulation – open letter",
+      "link": "https://andrewjneumann.com/thinking/open-letter-ai/",
       "source": "Web",
       "category": "community",
       "category_label": "Community & Discussion",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T20:50:40Z",
-      "summary": "1 points, 0 comments on Hacker News.",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T19:10:12Z",
+      "summary": "2 points, 0 comments on Hacker News.",
       "ethics_tags": [
-        "Transparency & Accountability"
+        "Regulation & Governance"
+      ],
+      "trend_score": 23
+    },
+    {
+      "title": "Exploration of LLMs, EEG and behavioral data to support attention and sleep",
+      "link": "https://arxiv.org/abs/2408.07822",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T18:50:54Z",
+      "summary": "2 points, 0 comments on Hacker News.",
+      "ethics_tags": [],
+      "trend_score": 0
+    },
+    {
+      "title": "Anthropic warns that AI research automation risks are becoming harder to assess",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGdWbXFoNjJNQ2pnak1EOXFpaFNwdDliMFJRcUxTUmIxaUlhNlhiZlBSQjZEZlFKa2JNZ1JDbFR0WTBQeEZfSGdQU0xFMXJQejEzcHJ2T3lZbUJKbjAwdHJCd3dkZGNYU09ac3RRUW9BLUIwbzJsWGVpMEVncUtOSFkwV0l3SFV2c0FOc2hBYlhVdDR3YkM4TW50QUlxcVRLalY3QmlkN1hNNWU1Q3lQRTRYUXJfR0c1SHhObXN5NNIBxAFBVV95cUxQVmdONnRTdTU4T081dllDenhIRDkybXVlTTVXNWhTYVlPRGd5UWlKSUZxRUs4aWt4NnIyd3I2UGtuWXZxVmZ2akxuLUIyaFpMY1duUkxSakl6dXh3TlRlSGpFYU1LaFJQaVFESk1LVlVBeEJEMWtqVDJLaUpwV2xXclhlS3FQQWFjdGhsUlNuSGF6M3k5UjZiQk5TOGNUMEU1bjNFVDR4aUZsQ202Y01yNUE5MmM5NDBiQk52UFBLTi1kb1Bq?oc=5",
+      "source": "Security Affairs",
+      "category": "research",
+      "category_label": "Research & Papers",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T18:37:13Z",
+      "summary": "Anthropic warns that AI research automation risks are becoming harder to assess Security Affairs",
+      "ethics_tags": [],
+      "trend_score": 46
+    },
+    {
+      "title": "Show HN: LLM VRAM and Decode Roofline Calculator (Presets and HF Config.json)",
+      "link": "https://www.educatum.com/tools/llm-vram-calculator/",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T18:31:59Z",
+      "summary": "2 points, 1 comments on Hacker News.",
+      "ethics_tags": [],
+      "trend_score": 0
+    },
+    {
+      "title": "Tiny Wars: Red Alert multiplayer game using Claude",
+      "link": "https://claude.ai/artifact/AuKpfFjN1dJmQdDRM7SqP6",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T18:10:47Z",
+      "summary": "4 points, 3 comments on Hacker News.",
+      "ethics_tags": [],
+      "trend_score": 16
+    },
+    {
+      "title": "LLMs on Urbit",
+      "link": "https://urbit.org/blog/llms-on-urbit",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T18:10:34Z",
+      "summary": "3 points, 1 comments on Hacker News.",
+      "ethics_tags": [],
+      "trend_score": 0
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "category": "labs",
+      "category_label": "Labs & Industry",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T18:00:00Z",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "ethics_tags": [
+        "Safety & Alignment",
+        "Regulation & Governance"
+      ],
+      "trend_score": 138
+    },
+    {
+      "title": "Competition Finding Universal Jailbreak Backdoors in Aligned LLMs",
+      "link": "https://arxiv.org/abs/2404.14461",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:50:36Z",
+      "summary": "2 points, 0 comments on Hacker News.",
+      "ethics_tags": [
+        "Safety & Alignment"
       ],
       "trend_score": 0
     },
     {
-      "title": "White House weighs new industry-backed AI safety group",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbTNSZDdpRmxKOS1rM1pLV1ZuUk5PaW93OThuQW9tcWJyLTV0STVsbnlFSGZZVGt3U01xdzhDM3hqLWNoSDZjTmoxS1pXQ1FiMjc3eFJWMmpud3JScnZoRlZiV1l6THNFUEJESFFxdnNhb0FwQ0ZKNUpUekswV3JiR3BLZXE?oc=5",
-      "source": "Politico",
+      "title": "Five Questions for Putting an LLM in Production",
+      "link": "https://rex.mindmeld360.com/blog/five-questions-llm-in-production",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:42:00Z",
+      "summary": "2 points, 0 comments on Hacker News.",
+      "ethics_tags": [],
+      "trend_score": 0
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajJYOVRoQk5oazhOZUx2NkVTZUxRWVZ2MUV6TnVkdTBLS3dzUUlMNkNPSjE1c3dHb3VvZ3JCLW8xWVZjeGFxYjJvMnlidERSTGFlLVRiRFFVRkc2RGF1MXFOTlFIWFZYMTI1X2VmN0htb1BINkhybEhCWGhBR1ZId1NNNGxiM0k?oc=5",
+      "source": "TechCrunch",
+      "category": "labs",
+      "category_label": "Labs & Industry",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:27:55Z",
+      "summary": "OpenAI reportedly sees major revenue slowdown TechCrunch",
+      "ethics_tags": [],
+      "trend_score": 32
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "category": "labs",
+      "category_label": "Labs & Industry",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:24:57Z",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single…",
+      "ethics_tags": [
+        "Energy & Environment"
+      ],
+      "trend_score": 37
+    },
+    {
+      "title": "Comparison of Fine-Tuning Methods for LLMs in Clinical Medicine by SFT and DPO",
+      "link": "https://www.jmir.org/2025/1/e76048",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:21:53Z",
+      "summary": "4 points, 0 comments on Hacker News.",
+      "ethics_tags": [],
+      "trend_score": 0
+    },
+    {
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZkenRsNG82ZnFLcF91WFFSbk1nQmg4cVZ1eTNKMjM3bU1TaW9HSkJ5S1Q3UnFFOHk0SUhMN2hEdGtZR3JtLXZLVFQyOGFlckhFemZKT2QySjcxYmVOQi1pelhXdmk2MXk4Mks2aE1rUTBRQ1Y5dFZodFpQdnRiWHZYdXdyWHhQZnpOYXFHTmppem9vNmU3ZERnUEhTRGpwUUE?oc=5",
+      "source": "The Decoder",
       "category": "ethics",
       "category_label": "Ethics & Society",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T20:47:00Z",
-      "summary": "White House weighs new industry-backed AI safety group Politico",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:18:55Z",
+      "summary": "Britain's AI safety watchdog laid out its first playbook for frontier models The Decoder",
       "ethics_tags": [
         "Safety & Alignment"
       ],
-      "trend_score": 58
+      "trend_score": 60
     },
     {
-      "title": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: No Such Model Yet",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84TE9pUkcyT0VoNi1DSjJCRnZCMTFoZDBVbFdaNGFQZGRXeG1yNF8tbGowUEl6ZFZYWGo3QXJWODFkdFEzaVJ0ZFhxMHFEVkRIUE8zT0paelBnRzVzcFhZWTFhbmF1Uy1pUjVR?oc=5",
-      "source": "OrcaRouter",
-      "category": "labs",
-      "category_label": "Labs & Industry",
-      "published_display": "Dec 11, 2026",
-      "published_iso": "2026-12-11T20:45:40Z",
-      "summary": "GPT-6.3 Astra vs DeepSeek V4.1 Pro: No Such Model Yet OrcaRouter",
+      "title": "LLM Customization and Fine-Tuning",
+      "link": "https://www.manning.com/books/llm-customization-and-fine-tuning",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T17:14:38Z",
+      "summary": "3 points, 0 comments on Hacker News.",
       "ethics_tags": [],
-      "trend_score": 22
+      "trend_score": 0
+    },
+    {
+      "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+      "link": "https://github.com/rithvik-708/turbo.cpp",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T16:12:51Z",
+      "summary": "3 points, 0 comments on Hacker News.",
+      "ethics_tags": [],
+      "trend_score": 0
+    },
+    {
+      "title": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0NmZGlkSnVNSGJ5bXVGU3lfR2RELVRWdnFwTzVQTlotSEsxM1Z5dWRJaWNlc3djdk5fcEhxVVpKYjA1R00zdGVjUFFic1lRbW1kWUhzNVFVX3lrLUExS1pYMGRQOTNIYXd4dkFKbkZQNTdIRTA0eVFLZm1yV1VQOGVOZjNCaUE?oc=5",
+      "source": "TIKR.com",
+      "category": "business",
+      "category_label": "Business & Funding",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T15:45:00Z",
+      "summary": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle TIKR.com",
+      "ethics_tags": [],
+      "trend_score": 38
+    },
+    {
+      "title": "Generations of LLM context compaction: early file refs dropped to 0%",
+      "link": "https://github.com/UTA-33/compaction-checkpoint",
+      "source": "Web",
+      "category": "community",
+      "category_label": "Community & Discussion",
+      "published_display": "Dec 12, 2026",
+      "published_iso": "2026-12-12T15:42:36Z",
+      "summary": "1 points, 0 comments on Hacker News.",
+      "ethics_tags": [],
+      "trend_score": 0
     }
   ]
 }

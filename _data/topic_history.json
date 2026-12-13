@@ -1,15 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-14",
-      "story_count": 3,
-      "topics": {
-        "funding": 3,
-        "OpenAI": 1,
-        "safety": 1
-      }
-    },
-    {
       "date": "2026-09-15",
       "story_count": 2,
       "topics": {
@@ -802,37 +793,45 @@
     },
     {
       "date": "2026-12-11",
-      "story_count": 38,
+      "story_count": 26,
       "topics": {
-        "Anthropic": 4,
-        "chip": 2,
-        "Claude": 1,
-        "DeepSeek": 1,
-        "funding": 12,
+        "Anthropic": 3,
+        "chip": 1,
+        "funding": 11,
         "GPT": 1,
         "Microsoft": 1,
-        "Nvidia": 8,
+        "Nvidia": 7,
         "OpenAI": 3,
         "regulation": 1,
-        "safety": 12
+        "safety": 3
       }
     },
     {
       "date": "2026-12-12",
-      "story_count": 31,
+      "story_count": 20,
       "topics": {
-        "agent": 1,
-        "Anthropic": 6,
-        "ChatGPT": 1,
-        "Claude": 1,
+        "Anthropic": 4,
         "data center": 1,
         "DeepSeek": 1,
         "funding": 1,
-        "GPT": 1,
-        "OpenAI": 5,
+        "OpenAI": 4,
         "regulation": 1,
-        "safety": 2,
+        "safety": 6,
         "video": 1
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "story_count": 23,
+      "topics": {
+        "agent": 2,
+        "Anthropic": 5,
+        "chip": 1,
+        "funding": 1,
+        "Microsoft": 1,
+        "OpenAI": 4,
+        "safety": 4,
+        "video": 3
       }
     }
   ]

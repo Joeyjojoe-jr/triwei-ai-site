@@ -1,14 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-18",
-      "story_count": 1,
-      "topics": {
-        "funding": 1,
-        "Google": 1
-      }
-    },
-    {
       "date": "2026-09-19",
       "story_count": 1,
       "topics": {
@@ -799,34 +791,52 @@
     },
     {
       "date": "2026-12-15",
-      "story_count": 5,
+      "story_count": 4,
       "topics": {
-        "funding": 5,
+        "funding": 4,
         "Google": 1,
-        "Nvidia": 3,
+        "Nvidia": 2,
         "OpenAI": 1
       }
     },
     {
       "date": "2026-12-16",
-      "story_count": 65,
+      "story_count": 43,
       "topics": {
-        "agent": 3,
-        "Anthropic": 9,
-        "chip": 1,
+        "Anthropic": 5,
+        "benchmark": 1,
         "data center": 1,
-        "DeepSeek": 2,
+        "DeepSeek": 1,
         "funding": 9,
-        "Gemini": 2,
-        "Google": 3,
-        "GPU": 1,
-        "Meta": 1,
-        "multimodal": 1,
-        "Nvidia": 6,
-        "OpenAI": 9,
-        "regulation": 3,
-        "safety": 11,
+        "lawsuit": 1,
+        "Nvidia": 5,
+        "OpenAI": 5,
+        "regulation": 1,
+        "safety": 8,
         "video": 1
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "story_count": 23,
+      "topics": {
+        "agent": 1,
+        "agentic": 1,
+        "Amazon": 4,
+        "Anthropic": 2,
+        "ChatGPT": 1,
+        "chip": 1,
+        "Claude": 2,
+        "DeepSeek": 1,
+        "funding": 1,
+        "Gemini": 1,
+        "Google": 3,
+        "lawsuit": 1,
+        "Meta": 2,
+        "Microsoft": 4,
+        "Nvidia": 1,
+        "OpenAI": 5,
+        "safety": 6
       }
     }
   ]

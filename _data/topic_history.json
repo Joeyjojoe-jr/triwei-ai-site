@@ -1,14 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-19",
-      "story_count": 1,
-      "topics": {
-        "funding": 1,
-        "Nvidia": 1
-      }
-    },
-    {
       "date": "2026-09-20",
       "story_count": 2,
       "topics": {
@@ -801,44 +793,44 @@
     },
     {
       "date": "2026-12-16",
-      "story_count": 19,
+      "story_count": 3,
       "topics": {
-        "Anthropic": 4,
-        "data center": 1,
-        "DeepSeek": 1,
-        "funding": 6,
-        "Nvidia": 4,
-        "OpenAI": 4,
-        "regulation": 1,
-        "safety": 5
+        "agent": 1,
+        "OpenAI": 1
       }
     },
     {
       "date": "2026-12-17",
-      "story_count": 68,
+      "story_count": 51,
       "topics": {
-        "agent": 3,
+        "agent": 5,
         "agentic": 2,
         "Amazon": 3,
-        "Anthropic": 5,
-        "chip": 2,
+        "Anthropic": 2,
+        "chip": 1,
         "Claude": 2,
-        "coding": 1,
-        "DeepSeek": 4,
+        "DeepSeek": 1,
         "funding": 14,
-        "Google": 3,
-        "GPT": 1,
+        "Google": 2,
         "lawsuit": 2,
         "Meta": 3,
         "Microsoft": 3,
-        "multimodal": 1,
-        "Nvidia": 8,
-        "OpenAI": 4,
+        "Nvidia": 7,
+        "OpenAI": 3,
         "privacy": 1,
         "regulation": 2,
         "robot": 1,
-        "safety": 12,
-        "video": 1
+        "safety": 14
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "story_count": 13,
+      "topics": {
+        "ChatGPT": 1,
+        "Claude": 1,
+        "GPT": 1,
+        "OpenAI": 2
       }
     }
   ]

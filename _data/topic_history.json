@@ -795,40 +795,37 @@
     },
     {
       "date": "2026-12-24",
-      "story_count": 11,
+      "story_count": 7,
       "topics": {
         "agent": 1,
-        "Anthropic": 3,
-        "benchmark": 3,
-        "chip": 1,
-        "Claude": 4,
+        "Anthropic": 2,
+        "benchmark": 2,
+        "Claude": 3,
         "DeepSeek": 3,
-        "Gemini": 2,
-        "Google": 2,
-        "GPT": 1,
-        "OpenAI": 3
+        "Gemini": 1,
+        "Google": 1,
+        "OpenAI": 1
       }
     },
     {
       "date": "2026-12-25",
-      "story_count": 34,
+      "story_count": 30,
       "topics": {
         "agentic": 1,
-        "Anthropic": 1,
         "benchmark": 2,
-        "DeepSeek": 4,
-        "funding": 11,
+        "DeepSeek": 3,
+        "funding": 10,
         "Gemini": 1,
         "Google": 2,
         "Nvidia": 3,
-        "OpenAI": 2,
-        "regulation": 2,
-        "safety": 8
+        "OpenAI": 1,
+        "regulation": 3,
+        "safety": 6
       }
     },
     {
       "date": "2026-12-26",
-      "story_count": 18,
+      "story_count": 14,
       "topics": {
         "agent": 1,
         "Anthropic": 1,
@@ -846,11 +843,18 @@
     },
     {
       "date": "2026-12-27",
-      "story_count": 7,
+      "story_count": 13,
       "topics": {
-        "agent": 2,
-        "data center": 1,
-        "GPU": 1
+        "agent": 1,
+        "benchmark": 1,
+        "chip": 1,
+        "Claude": 2,
+        "coding": 1,
+        "funding": 1,
+        "GPU": 1,
+        "Nvidia": 1,
+        "OpenAI": 2,
+        "safety": 2
       }
     }
   ]

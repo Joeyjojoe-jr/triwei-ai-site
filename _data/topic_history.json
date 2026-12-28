@@ -1,13 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-29",
-      "story_count": 1,
-      "topics": {
-        "funding": 1
-      }
-    },
-    {
       "date": "2026-09-30",
       "story_count": 8,
       "topics": {
@@ -806,23 +799,23 @@
     },
     {
       "date": "2026-12-25",
-      "story_count": 26,
+      "story_count": 19,
       "topics": {
         "agentic": 1,
-        "benchmark": 2,
-        "DeepMind": 2,
+        "benchmark": 1,
+        "DeepMind": 1,
         "DeepSeek": 3,
-        "funding": 11,
+        "funding": 7,
         "Gemini": 1,
-        "Google": 2,
-        "Nvidia": 4,
-        "regulation": 2,
-        "safety": 2
+        "Google": 1,
+        "Nvidia": 3,
+        "OpenAI": 1,
+        "regulation": 2
       }
     },
     {
       "date": "2026-12-26",
-      "story_count": 12,
+      "story_count": 13,
       "topics": {
         "agent": 1,
         "Anthropic": 1,
@@ -835,24 +828,39 @@
         "Nvidia": 1,
         "OpenAI": 1,
         "regulation": 2,
-        "safety": 4
+        "safety": 5
       }
     },
     {
       "date": "2026-12-27",
-      "story_count": 26,
+      "story_count": 20,
       "topics": {
-        "Anthropic": 1,
-        "benchmark": 1,
-        "chip": 1,
+        "Anthropic": 2,
+        "benchmark": 2,
+        "chip": 2,
         "Claude": 3,
         "DeepMind": 1,
         "DeepSeek": 1,
-        "Gemini": 2,
-        "Google": 2,
-        "Nvidia": 3,
-        "regulation": 3,
+        "funding": 2,
+        "Gemini": 3,
+        "Google": 3,
+        "Nvidia": 2,
+        "OpenAI": 1,
+        "regulation": 2,
         "safety": 3
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "story_count": 18,
+      "topics": {
+        "agent": 1,
+        "Anthropic": 1,
+        "benchmark": 1,
+        "chip": 3,
+        "Claude": 4,
+        "funding": 2,
+        "regulation": 1
       }
     }
   ]

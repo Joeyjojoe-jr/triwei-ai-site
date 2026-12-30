@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-29T23:21:04.233869Z",
-  "generated_display": "Dec 29, 2026",
-  "coverage_generated_display": "December 29, 2026 at 5:21 PM CST",
+  "generated_utc": "2026-12-30T05:51:09.202478Z",
+  "generated_display": "Dec 30, 2026",
+  "coverage_generated_display": "December 29, 2026 at 11:51 PM CST",
   "diffusion_watch": {
     "coverage": {
       "story_count": 2,
@@ -16,14 +16,18 @@
         {
           "name": "Capability convergence",
           "count": 2
+        },
+        {
+          "name": "Open weights",
+          "count": 1
         }
       ],
       "stories": [
         {
-          "title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
-          "source": "Fello AI",
-          "published_display": "Dec 29, 2026",
+          "title": "DeepSeek leads simulated hacking test, but 13 frontier models refuse to attack",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMllHUXBid3I2dUJEbjFGU3VRNUFVRVYzOEo4WlBZWW1ZbkNVcnFVWndOUjlSVkliN3M3M0dGNjhOZWpBYVlZMGVjUExUcW9Cek9mRDBzbFFGUzZ2anp5OWo5Y29vQUVlSGx3bUZLUDRXWkhFWXIwQkZUbmQ4UTlBSktLUHN4TXpTT05QY21aVDJoN19yb3U3Z0NZX2Y0QmMtTVdSWUgzRl83clhnVzhiRA?oc=5",
+          "source": "Superpower Daily",
+          "published_display": "Dec 30, 2026",
           "labs": [
             "DeepSeek"
           ],
@@ -32,19 +36,20 @@
           ]
         },
         {
-          "title": "DeepSeek outperforms Mythos and Astra in $1,000 cybersecurity test",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWNTTGtNZUxaTWE1c1A2SWdQVklULXk4UVE5S3hFd28tZkcwVkNkUFRFclpIM0dtUV9kYmg4bldnTlJ3aG9zcmkyZHVsdmxYTXlkdmxRTUxQakFBZXVPN3JSaEt6aHpPUnlQWElULVJCT185V3BoMndCSWNPVklWbFhfSjZmcWhSWURaOE5XNkxVU1JlUGtfbTZ5T2UtSjhJdmMtQVU4RExsckkxWVVmTg?oc=5",
-          "source": "Yahoo Finance",
-          "published_display": "Dec 28, 2026",
+          "title": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGZhMTducnNuWjI5a3l1ZkpJbUViaS1jWk82UjE5amJLeC1XVHg2X1pnMWVJYVo2MEtYaHFXbl9vNUFzWm5EMWRzT18zZzVuRi1mZG1YQ0xEajhad294aXpud3ZLUndMQXoxNHAwWnZTY1J4MV9qMlNLd1FULVdQb291LVVjTFJaVE83TF96dWg3Z21YTzRBVGZMMWgxRjhDUmpvWHVCdURBSUZJeU9PTVNqS1U1Q3JUNVcwY3JxaTMydkhXYk9GeHowX282LXpFMl9ZdUtSTVRTX3A0bkJKN251dw?oc=5",
+          "source": "TechRadar",
+          "published_display": "Dec 30, 2026",
           "labs": [
             "DeepSeek"
           ],
           "signals": [
+            "Open weights",
             "Capability convergence"
           ]
         }
       ],
-      "observed_days": 85,
+      "observed_days": 86,
       "window_days": 365,
       "daily": [
         {
@@ -926,6 +931,17 @@
           "signals": {
             "Capability convergence": 1
           }
+        },
+        {
+          "date": "2026-12-30",
+          "story_count": 2,
+          "labs": {
+            "DeepSeek": 2
+          },
+          "signals": {
+            "Capability convergence": 2,
+            "Open weights": 1
+          }
         }
       ],
       "metric": "Distinct TriWei stories connecting a tracked China-based lab to distillation, model extraction, open weights, or frontier-capability convergence",
@@ -1010,7 +1026,7 @@
   "supply_chain": {
     "verified_on": "2026-07-20",
     "verified_display": "Jul 20, 2026",
-    "age_days": 162,
+    "age_days": 163,
     "freshness": "review_due",
     "stages": [
       {
@@ -1368,11 +1384,6 @@
         "term": "funding",
         "total": 230,
         "points": [
-          {
-            "date": "2026-10-01",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-02",
             "count": 4,
@@ -1810,25 +1821,25 @@
           },
           {
             "date": "2026-12-28",
-            "count": 6,
-            "share": 23.1
+            "count": 5,
+            "share": 100.0
           },
           {
             "date": "2026-12-29",
             "count": 8,
-            "share": 18.2
+            "share": 30.8
+          },
+          {
+            "date": "2026-12-30",
+            "count": 1,
+            "share": 2.6
           }
         ]
       },
       {
         "term": "safety",
-        "total": 94,
+        "total": 97,
         "points": [
-          {
-            "date": "2026-10-01",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-02",
             "count": 0,
@@ -2266,13 +2277,18 @@
           },
           {
             "date": "2026-12-28",
-            "count": 4,
-            "share": 15.4
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-12-29",
+            "count": 7,
+            "share": 26.9
+          },
+          {
+            "date": "2026-12-30",
             "count": 5,
-            "share": 11.4
+            "share": 12.8
           }
         ]
       },
@@ -2280,11 +2296,6 @@
         "term": "Anthropic",
         "total": 89,
         "points": [
-          {
-            "date": "2026-10-01",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-02",
             "count": 0,
@@ -2722,25 +2733,25 @@
           },
           {
             "date": "2026-12-28",
-            "count": 5,
-            "share": 19.2
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-12-29",
-            "count": 5,
-            "share": 11.4
+            "count": 7,
+            "share": 26.9
+          },
+          {
+            "date": "2026-12-30",
+            "count": 3,
+            "share": 7.7
           }
         ]
       },
       {
         "term": "Nvidia",
-        "total": 81,
+        "total": 77,
         "points": [
-          {
-            "date": "2026-10-01",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-02",
             "count": 0,
@@ -3178,25 +3189,25 @@
           },
           {
             "date": "2026-12-28",
-            "count": 4,
-            "share": 15.4
+            "count": 1,
+            "share": 20.0
           },
           {
             "date": "2026-12-29",
-            "count": 3,
-            "share": 6.8
+            "count": 2,
+            "share": 7.7
+          },
+          {
+            "date": "2026-12-30",
+            "count": 0,
+            "share": 0.0
           }
         ]
       },
       {
         "term": "regulation",
-        "total": 43,
+        "total": 41,
         "points": [
-          {
-            "date": "2026-10-01",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-02",
             "count": 0,
@@ -3634,25 +3645,25 @@
           },
           {
             "date": "2026-12-28",
-            "count": 4,
-            "share": 15.4
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-12-29",
+            "count": 2,
+            "share": 7.7
+          },
+          {
+            "date": "2026-12-30",
             "count": 1,
-            "share": 2.3
+            "share": 2.6
           }
         ]
       },
       {
         "term": "OpenAI",
-        "total": 36,
+        "total": 34,
         "points": [
-          {
-            "date": "2026-10-01",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-02",
             "count": 0,
@@ -4090,13 +4101,18 @@
           },
           {
             "date": "2026-12-28",
-            "count": 4,
-            "share": 15.4
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-12-29",
-            "count": 2,
-            "share": 4.5
+            "count": 1,
+            "share": 3.8
+          },
+          {
+            "date": "2026-12-30",
+            "count": 3,
+            "share": 7.7
           }
         ]
       }
@@ -4130,55 +4146,55 @@
     "companies": [
       {
         "name": "Anthropic",
-        "story_count": 11,
+        "story_count": 10,
         "cells": [
           {
             "key": "hardware",
             "label": "Chips & hardware",
-            "count": 1
+            "count": 0
           },
           {
             "key": "cloud",
             "label": "Cloud & compute",
-            "count": 1
+            "count": 0
           },
           {
             "key": "models",
             "label": "Models & research",
-            "count": 1
+            "count": 0
           },
           {
             "key": "apps",
             "label": "Tools & applications",
-            "count": 2
+            "count": 3
           },
           {
             "key": "society",
             "label": "Policy & society",
-            "count": 9
+            "count": 3
           }
         ]
       },
       {
         "name": "DeepSeek",
-        "story_count": 7,
+        "story_count": 5,
         "cells": [
           {
             "key": "hardware",
             "label": "Chips & hardware",
-            "count": 1
+            "count": 0
           },
           {
             "key": "cloud",
             "label": "Cloud & compute",
+            "count": 1
+          },
+          {
+            "key": "models",
+            "label": "Models & research",
             "count": 3
           },
           {
-            "key": "models",
-            "label": "Models & research",
-            "count": 4
-          },
-          {
             "key": "apps",
             "label": "Tools & applications",
             "count": 1
@@ -4186,59 +4202,28 @@
           {
             "key": "society",
             "label": "Policy & society",
-            "count": 2
-          }
-        ]
-      },
-      {
-        "name": "Nvidia",
-        "story_count": 7,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 6
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
-            "count": 0
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
             "count": 1
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 2
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 0
           }
         ]
       },
       {
         "name": "OpenAI",
-        "story_count": 6,
+        "story_count": 4,
         "cells": [
           {
             "key": "hardware",
             "label": "Chips & hardware",
-            "count": 0
+            "count": 1
           },
           {
             "key": "cloud",
             "label": "Cloud & compute",
-            "count": 1
+            "count": 0
           },
           {
             "key": "models",
             "label": "Models & research",
-            "count": 1
+            "count": 0
           },
           {
             "key": "apps",
@@ -4248,7 +4233,7 @@
           {
             "key": "society",
             "label": "Policy & society",
-            "count": 6
+            "count": 0
           }
         ]
       },
@@ -4259,7 +4244,38 @@
           {
             "key": "hardware",
             "label": "Chips & hardware",
+            "count": 1
+          },
+          {
+            "key": "cloud",
+            "label": "Cloud & compute",
+            "count": 1
+          },
+          {
+            "key": "models",
+            "label": "Models & research",
+            "count": 3
+          },
+          {
+            "key": "apps",
+            "label": "Tools & applications",
+            "count": 1
+          },
+          {
+            "key": "society",
+            "label": "Policy & society",
             "count": 0
+          }
+        ]
+      },
+      {
+        "name": "Nvidia",
+        "story_count": 3,
+        "cells": [
+          {
+            "key": "hardware",
+            "label": "Chips & hardware",
+            "count": 3
           },
           {
             "key": "cloud",
@@ -4269,105 +4285,12 @@
           {
             "key": "models",
             "label": "Models & research",
+            "count": 0
+          },
+          {
+            "key": "apps",
+            "label": "Tools & applications",
             "count": 2
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 0
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "name": "Moonshot",
-        "story_count": 2,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 1
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
-            "count": 0
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
-            "count": 1
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 0
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "name": "Microsoft",
-        "story_count": 1,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 0
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
-            "count": 0
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
-            "count": 0
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 0
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 1
-          }
-        ]
-      },
-      {
-        "name": "Mistral",
-        "story_count": 1,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 0
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
-            "count": 0
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
-            "count": 1
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 0
           },
           {
             "key": "society",
@@ -4377,7 +4300,7 @@
         ]
       }
     ],
-    "max_count": 9,
+    "max_count": 3,
     "metric": "Distinct stories mentioning both the company and layer",
     "source": "coverage"
   },
@@ -4385,7 +4308,7 @@
     "status": "available",
     "verified_on": "2026-07-20",
     "verified_display": "Jul 20, 2026",
-    "age_days": 162,
+    "age_days": 163,
     "max_current_age_days": 30,
     "freshness": "expired",
     "models": [

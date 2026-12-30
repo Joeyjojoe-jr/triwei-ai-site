@@ -1,15 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-10-01",
-      "story_count": 1,
-      "topics": {
-        "benchmark": 1,
-        "Gemini": 1,
-        "Google": 1
-      }
-    },
-    {
       "date": "2026-10-02",
       "story_count": 7,
       "topics": {
@@ -825,34 +816,42 @@
     },
     {
       "date": "2026-12-28",
-      "story_count": 26,
+      "story_count": 5,
       "topics": {
-        "Anthropic": 5,
-        "benchmark": 2,
-        "DeepSeek": 1,
-        "funding": 6,
-        "Mistral": 1,
-        "Nvidia": 4,
-        "OpenAI": 4,
-        "regulation": 4,
-        "safety": 4
+        "funding": 5,
+        "Nvidia": 1
       }
     },
     {
       "date": "2026-12-29",
-      "story_count": 44,
+      "story_count": 26,
       "topics": {
-        "agent": 2,
-        "Anthropic": 5,
-        "benchmark": 2,
-        "Claude": 2,
-        "DeepSeek": 6,
+        "agent": 1,
+        "Anthropic": 7,
+        "Claude": 4,
+        "DeepSeek": 2,
         "funding": 8,
+        "Nvidia": 2,
+        "OpenAI": 1,
+        "privacy": 3,
+        "regulation": 2,
+        "safety": 7
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "story_count": 39,
+      "topics": {
+        "agent": 1,
+        "Anthropic": 3,
+        "benchmark": 4,
+        "Claude": 2,
+        "DeepSeek": 3,
+        "funding": 1,
         "Gemini": 1,
         "Google": 3,
-        "Microsoft": 1,
-        "Nvidia": 3,
-        "OpenAI": 2,
+        "GPU": 1,
+        "OpenAI": 3,
         "privacy": 1,
         "regulation": 1,
         "safety": 5

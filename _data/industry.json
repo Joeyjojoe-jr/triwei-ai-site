@@ -1,53 +1,14 @@
 {
-  "generated_utc": "2027-01-01T06:16:31.285872Z",
+  "generated_utc": "2027-01-01T19:41:10.149432Z",
   "generated_display": "Jan 01, 2027",
-  "coverage_generated_display": "January 1, 2027 at 12:16 AM CST",
+  "coverage_generated_display": "January 1, 2027 at 1:41 PM CST",
   "diffusion_watch": {
     "coverage": {
-      "story_count": 2,
-      "lab_count": 2,
-      "labs": [
-        {
-          "name": "DeepSeek",
-          "count": 1
-        },
-        {
-          "name": "Alibaba / Qwen",
-          "count": 1
-        }
-      ],
-      "signals": [
-        {
-          "name": "Capability convergence",
-          "count": 2
-        }
-      ],
-      "stories": [
-        {
-          "title": "DeepSeek tops AI hacking benchmark with a simulated 23-cent breach as 13 frontier models refuse",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5",
-          "source": "dukagjini.com",
-          "published_display": "Dec 30, 2026",
-          "labs": [
-            "DeepSeek"
-          ],
-          "signals": [
-            "Capability convergence"
-          ]
-        },
-        {
-          "title": "Alibaba's New AI Agent Tops Decision Benchmark: Can It Challenge US Rivals?",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRTJmM05WVjBUZ01nYTgwMkZTc0k5VGdFWlZta0tYMTdZbGtkaE1aRTh4cnVUOXdmQngxR3N1Y3VfNm53Q3I3b0ZBMXdCWlFtR1VRT1U4QVdQcTlLV2dleVVrMjJTNXNiTU5RQzZGVFIteFA1T2RDODBRQXRlMk82WTBjMDNEMnBNNFBLVFhXMWlhcWFKWjhqdWMyX3JQbXJWcGFV?oc=5",
-          "source": "Coinpaper",
-          "published_display": "Dec 30, 2026",
-          "labs": [
-            "Alibaba / Qwen"
-          ],
-          "signals": [
-            "Capability convergence"
-          ]
-        }
-      ],
+      "story_count": 0,
+      "lab_count": 0,
+      "labs": [],
+      "signals": [],
+      "stories": [],
       "observed_days": 86,
       "window_days": 365,
       "daily": [
@@ -1821,12 +1782,12 @@
           {
             "date": "2026-12-30",
             "count": 8,
-            "share": 40.0
+            "share": 61.5
           },
           {
             "date": "2026-12-31",
             "count": 6,
-            "share": 14.3
+            "share": 37.5
           },
           {
             "date": "2027-01-01",
@@ -1837,7 +1798,7 @@
       },
       {
         "term": "safety",
-        "total": 94,
+        "total": 96,
         "points": [
           {
             "date": "2026-10-04",
@@ -2281,19 +2242,19 @@
           },
           {
             "date": "2026-12-31",
-            "count": 9,
-            "share": 21.4
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2027-01-01",
-            "count": 0,
-            "share": 0.0
+            "count": 11,
+            "share": 26.8
           }
         ]
       },
       {
         "term": "Anthropic",
-        "total": 89,
+        "total": 91,
         "points": [
           {
             "date": "2026-10-04",
@@ -2737,13 +2698,13 @@
           },
           {
             "date": "2026-12-31",
-            "count": 10,
-            "share": 23.8
+            "count": 5,
+            "share": 31.2
           },
           {
             "date": "2027-01-01",
-            "count": 0,
-            "share": 0.0
+            "count": 7,
+            "share": 17.1
           }
         ]
       },
@@ -3189,12 +3150,12 @@
           {
             "date": "2026-12-30",
             "count": 4,
-            "share": 20.0
+            "share": 30.8
           },
           {
             "date": "2026-12-31",
             "count": 2,
-            "share": 4.8
+            "share": 12.5
           },
           {
             "date": "2027-01-01",
@@ -3205,7 +3166,7 @@
       },
       {
         "term": "regulation",
-        "total": 44,
+        "total": 40,
         "points": [
           {
             "date": "2026-10-04",
@@ -3649,19 +3610,19 @@
           },
           {
             "date": "2026-12-31",
-            "count": 6,
-            "share": 14.3
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2027-01-01",
-            "count": 0,
-            "share": 0.0
+            "count": 2,
+            "share": 4.9
           }
         ]
       },
       {
         "term": "OpenAI",
-        "total": 32,
+        "total": 34,
         "points": [
           {
             "date": "2026-10-04",
@@ -4106,12 +4067,12 @@
           {
             "date": "2026-12-31",
             "count": 2,
-            "share": 4.8
+            "share": 12.5
           },
           {
             "date": "2027-01-01",
-            "count": 0,
-            "share": 0.0
+            "count": 2,
+            "share": 4.9
           }
         ]
       }
@@ -4145,7 +4106,7 @@
     "companies": [
       {
         "name": "Anthropic",
-        "story_count": 12,
+        "story_count": 15,
         "cells": [
           {
             "key": "hardware",
@@ -4155,7 +4116,7 @@
           {
             "key": "cloud",
             "label": "Cloud & compute",
-            "count": 1
+            "count": 2
           },
           {
             "key": "models",
@@ -4165,12 +4126,43 @@
           {
             "key": "apps",
             "label": "Tools & applications",
-            "count": 1
+            "count": 3
           },
           {
             "key": "society",
             "label": "Policy & society",
             "count": 1
+          }
+        ]
+      },
+      {
+        "name": "Google",
+        "story_count": 6,
+        "cells": [
+          {
+            "key": "hardware",
+            "label": "Chips & hardware",
+            "count": 2
+          },
+          {
+            "key": "cloud",
+            "label": "Cloud & compute",
+            "count": 1
+          },
+          {
+            "key": "models",
+            "label": "Models & research",
+            "count": 0
+          },
+          {
+            "key": "apps",
+            "label": "Tools & applications",
+            "count": 0
+          },
+          {
+            "key": "society",
+            "label": "Policy & society",
+            "count": 2
           }
         ]
       },
@@ -4206,18 +4198,49 @@
         ]
       },
       {
-        "name": "DeepSeek",
+        "name": "OpenAI",
         "story_count": 5,
         "cells": [
           {
             "key": "hardware",
             "label": "Chips & hardware",
-            "count": 1
+            "count": 0
           },
           {
             "key": "cloud",
             "label": "Cloud & compute",
             "count": 0
+          },
+          {
+            "key": "models",
+            "label": "Models & research",
+            "count": 1
+          },
+          {
+            "key": "apps",
+            "label": "Tools & applications",
+            "count": 2
+          },
+          {
+            "key": "society",
+            "label": "Policy & society",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "xAI",
+        "story_count": 5,
+        "cells": [
+          {
+            "key": "hardware",
+            "label": "Chips & hardware",
+            "count": 0
+          },
+          {
+            "key": "cloud",
+            "label": "Cloud & compute",
+            "count": 1
           },
           {
             "key": "models",
@@ -4237,44 +4260,13 @@
         ]
       },
       {
-        "name": "Google",
-        "story_count": 4,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 2
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
-            "count": 0
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
-            "count": 0
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 0
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "name": "OpenAI",
+        "name": "DeepSeek",
         "story_count": 3,
         "cells": [
           {
             "key": "hardware",
             "label": "Chips & hardware",
-            "count": 0
+            "count": 1
           },
           {
             "key": "cloud",
@@ -4284,12 +4276,12 @@
           {
             "key": "models",
             "label": "Models & research",
-            "count": 0
+            "count": 1
           },
           {
             "key": "apps",
             "label": "Tools & applications",
-            "count": 2
+            "count": 1
           },
           {
             "key": "society",
@@ -4299,7 +4291,7 @@
         ]
       },
       {
-        "name": "xAI",
+        "name": "Meta",
         "story_count": 2,
         "cells": [
           {
@@ -4310,37 +4302,6 @@
           {
             "key": "cloud",
             "label": "Cloud & compute",
-            "count": 1
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
-            "count": 1
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
-            "count": 0
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "name": "Microsoft",
-        "story_count": 1,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 0
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
             "count": 0
           },
           {
@@ -4356,7 +4317,7 @@
           {
             "key": "society",
             "label": "Policy & society",
-            "count": 0
+            "count": 2
           }
         ]
       }

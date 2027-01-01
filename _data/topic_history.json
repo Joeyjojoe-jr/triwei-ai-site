@@ -813,14 +813,12 @@
     },
     {
       "date": "2026-12-30",
-      "story_count": 20,
+      "story_count": 13,
       "topics": {
-        "agent": 1,
         "Amazon": 1,
-        "benchmark": 4,
+        "benchmark": 1,
         "chip": 1,
         "Claude": 1,
-        "DeepSeek": 1,
         "funding": 8,
         "Google": 2,
         "Nvidia": 4
@@ -828,33 +826,38 @@
     },
     {
       "date": "2026-12-31",
-      "story_count": 42,
+      "story_count": 16,
       "topics": {
-        "agentic": 1,
-        "Anthropic": 10,
+        "Anthropic": 5,
         "benchmark": 2,
         "ChatGPT": 1,
-        "Claude": 2,
+        "Claude": 1,
         "coding": 1,
-        "DeepSeek": 4,
+        "DeepSeek": 2,
         "funding": 6,
-        "Gemini": 1,
-        "Google": 2,
+        "Google": 1,
         "Grok": 2,
-        "Microsoft": 1,
         "Nvidia": 2,
-        "OpenAI": 2,
-        "privacy": 1,
-        "regulation": 6,
-        "safety": 9
+        "OpenAI": 2
       }
     },
     {
       "date": "2027-01-01",
-      "story_count": 7,
+      "story_count": 41,
       "topics": {
-        "agent": 3,
-        "ChatGPT": 1
+        "agent": 2,
+        "Anthropic": 7,
+        "Claude": 4,
+        "coding": 1,
+        "DeepSeek": 1,
+        "Gemini": 1,
+        "Google": 2,
+        "GPT": 1,
+        "Grok": 3,
+        "Meta": 2,
+        "OpenAI": 2,
+        "regulation": 2,
+        "safety": 11
       }
     }
   ]

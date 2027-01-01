@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-31T23:21:38.724196Z",
-  "generated_display": "Dec 31, 2026",
-  "coverage_generated_display": "December 31, 2026 at 5:21 PM CST",
+  "generated_utc": "2027-01-01T06:16:31.285872Z",
+  "generated_display": "Jan 01, 2027",
+  "coverage_generated_display": "January 1, 2027 at 12:16 AM CST",
   "diffusion_watch": {
     "coverage": {
       "story_count": 2,
@@ -1025,7 +1025,7 @@
   "supply_chain": {
     "verified_on": "2026-07-20",
     "verified_display": "Jul 20, 2026",
-    "age_days": 164,
+    "age_days": 165,
     "freshness": "review_due",
     "stages": [
       {
@@ -1381,13 +1381,8 @@
     "series": [
       {
         "term": "funding",
-        "total": 231,
+        "total": 228,
         "points": [
-          {
-            "date": "2026-10-03",
-            "count": 3,
-            "share": 75.0
-          },
           {
             "date": "2026-10-04",
             "count": 2,
@@ -1825,13 +1820,18 @@
           },
           {
             "date": "2026-12-30",
-            "count": 9,
-            "share": 40.9
+            "count": 8,
+            "share": 40.0
           },
           {
             "date": "2026-12-31",
-            "count": 5,
-            "share": 10.6
+            "count": 6,
+            "share": 14.3
+          },
+          {
+            "date": "2027-01-01",
+            "count": 0,
+            "share": 0.0
           }
         ]
       },
@@ -1839,11 +1839,6 @@
         "term": "safety",
         "total": 94,
         "points": [
-          {
-            "date": "2026-10-03",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-04",
             "count": 0,
@@ -2281,25 +2276,25 @@
           },
           {
             "date": "2026-12-30",
-            "count": 1,
-            "share": 4.5
+            "count": 0,
+            "share": 0.0
           },
           {
             "date": "2026-12-31",
-            "count": 8,
-            "share": 17.0
+            "count": 9,
+            "share": 21.4
+          },
+          {
+            "date": "2027-01-01",
+            "count": 0,
+            "share": 0.0
           }
         ]
       },
       {
         "term": "Anthropic",
-        "total": 87,
+        "total": 89,
         "points": [
-          {
-            "date": "2026-10-03",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-04",
             "count": 0,
@@ -2742,8 +2737,13 @@
           },
           {
             "date": "2026-12-31",
-            "count": 8,
-            "share": 17.0
+            "count": 10,
+            "share": 23.8
+          },
+          {
+            "date": "2027-01-01",
+            "count": 0,
+            "share": 0.0
           }
         ]
       },
@@ -2751,11 +2751,6 @@
         "term": "Nvidia",
         "total": 81,
         "points": [
-          {
-            "date": "2026-10-03",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-04",
             "count": 0,
@@ -3194,12 +3189,17 @@
           {
             "date": "2026-12-30",
             "count": 4,
-            "share": 18.2
+            "share": 20.0
           },
           {
             "date": "2026-12-31",
             "count": 2,
-            "share": 4.3
+            "share": 4.8
+          },
+          {
+            "date": "2027-01-01",
+            "count": 0,
+            "share": 0.0
           }
         ]
       },
@@ -3207,11 +3207,6 @@
         "term": "regulation",
         "total": 44,
         "points": [
-          {
-            "date": "2026-10-03",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-04",
             "count": 0,
@@ -3655,19 +3650,19 @@
           {
             "date": "2026-12-31",
             "count": 6,
-            "share": 12.8
+            "share": 14.3
+          },
+          {
+            "date": "2027-01-01",
+            "count": 0,
+            "share": 0.0
           }
         ]
       },
       {
         "term": "OpenAI",
-        "total": 34,
+        "total": 32,
         "points": [
-          {
-            "date": "2026-10-03",
-            "count": 0,
-            "share": 0.0
-          },
           {
             "date": "2026-10-04",
             "count": 0,
@@ -4110,8 +4105,13 @@
           },
           {
             "date": "2026-12-31",
-            "count": 4,
-            "share": 8.5
+            "count": 2,
+            "share": 4.8
+          },
+          {
+            "date": "2027-01-01",
+            "count": 0,
+            "share": 0.0
           }
         ]
       }
@@ -4165,43 +4165,12 @@
           {
             "key": "apps",
             "label": "Tools & applications",
-            "count": 2
-          },
-          {
-            "key": "society",
-            "label": "Policy & society",
-            "count": 0
-          }
-        ]
-      },
-      {
-        "name": "Google",
-        "story_count": 6,
-        "cells": [
-          {
-            "key": "hardware",
-            "label": "Chips & hardware",
-            "count": 2
-          },
-          {
-            "key": "cloud",
-            "label": "Cloud & compute",
-            "count": 0
-          },
-          {
-            "key": "models",
-            "label": "Models & research",
-            "count": 0
-          },
-          {
-            "key": "apps",
-            "label": "Tools & applications",
             "count": 1
           },
           {
             "key": "society",
             "label": "Policy & society",
-            "count": 0
+            "count": 1
           }
         ]
       },
@@ -4268,8 +4237,39 @@
         ]
       },
       {
-        "name": "OpenAI",
+        "name": "Google",
         "story_count": 4,
+        "cells": [
+          {
+            "key": "hardware",
+            "label": "Chips & hardware",
+            "count": 2
+          },
+          {
+            "key": "cloud",
+            "label": "Cloud & compute",
+            "count": 0
+          },
+          {
+            "key": "models",
+            "label": "Models & research",
+            "count": 0
+          },
+          {
+            "key": "apps",
+            "label": "Tools & applications",
+            "count": 0
+          },
+          {
+            "key": "society",
+            "label": "Policy & society",
+            "count": 0
+          }
+        ]
+      },
+      {
+        "name": "OpenAI",
+        "story_count": 3,
         "cells": [
           {
             "key": "hardware",
@@ -4279,17 +4279,17 @@
           {
             "key": "cloud",
             "label": "Cloud & compute",
-            "count": 1
+            "count": 0
           },
           {
             "key": "models",
             "label": "Models & research",
-            "count": 2
+            "count": 0
           },
           {
             "key": "apps",
             "label": "Tools & applications",
-            "count": 3
+            "count": 2
           },
           {
             "key": "society",
@@ -4369,7 +4369,7 @@
     "status": "available",
     "verified_on": "2026-07-20",
     "verified_display": "Jul 20, 2026",
-    "age_days": 164,
+    "age_days": 165,
     "max_current_age_days": 30,
     "freshness": "expired",
     "models": [
